@@ -6,6 +6,26 @@
       "siteUrl": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/bg-p/fbc_fabricupdatesblogs",
       "articles": [
         {
+          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Upgrade-existing-SQL-analytics-endpoints-with-the-new-metadata/ba-p/5446936",
+          "author": "prl",
+          "description": "You can now upgrade existing SQL analytics endpoints to new metadata sync. New metadata sync is generally available, and new SQL analytics endpoints already use it by default. With the upgrade path, the endpoints behind your existing reports, notebooks, and apps can move to new metadata sync too.\r\nYou choose when each endpoint upgrades. A read-only assessment shows which tables are ready before anything changes, and the upgrade reports a result for every table. To learn what new metadata sync changes, refer to the New metadata sync on SQL analytics endpoint (Generally Available)documentation.\r\nWhy upgrade your existing endpoints\r\nExisting endpoints often serve your most important workloads. After an upgrade, they work the same way as new endpoints:\r\n\r\nData visible within seconds: New lakeh…",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Upgrade-existing-SQL-analytics-endpoints-with-the-new-metadata/ba-p/5446936",
+          "publishedOn": "2026-12-03T18:00:00.000Z",
+          "wordCount": null,
+          "title": "Upgrade existing SQL analytics endpoints with the new metadata sync upgrade APIs (Preview)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
+          "author": "prl",
+          "description": "New metadata sync for the SQL analytics endpoint is now generally available in Microsoft Fabric. When data lands in a lakehouse table, new metadata sync makes it queryable with T-SQL within seconds. It also checks freshness when a query arrives, so reads right after a load don't wait for the next background cycle.\r\nFor you, that means fewer pipeline steps that exist only to refresh metadata, and fewer reports that show yesterday's numbers after today's load finished. New metadata sync is part of the updates announced in Fabric Data Warehouse at Ignite: Built for AI-era analytics.\r\nMetadata sync capabilities\r\nEvery lakehouse and mirrored database in Fabric includes a SQL analytics endpoint. Each Delta table appears as a SQL table that you can query with T-SQL, without copying data. Because …",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/New-metadata-sync-on-SQL-analytics-endpoint-Generally-Available/ba-p/5446933",
+          "publishedOn": "2026-12-03T17:00:00.000Z",
+          "wordCount": null,
+          "title": "New metadata sync on SQL analytics endpoint (Generally Available)",
+          "imageUrl": null
+        },
+        {
           "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-Demand-Billing-for-OneLake-Pay-Only-for-What-You-Use/ba-p/5428932",
           "author": "ElizabethO",
           "description": "Microsoft OneLake brings your entire data estate, whether in OneLake or across multiple clouds, into a single, open data lake for analytics, AI, and business applications. Until now, accessing OneLake required active Fabric capacity, so pausing or throttling could affect data availability.\r\nOn-demand billing and Fabric Zero-Provisioned (F0) for OneLake compute changes this model. OneLake transactions are now billed separately from Fabric capacity based on consumption, so you pay for the operations you actually perform instead of maintaining Fabric capacity solely to read or write data and you get it at the same pay-as-you-go price you already know.\r\nThis flexibility lets you use OneLake as your enterprise data lake alongside Fabric, Databricks, or Snowflake, without paying for idle resourc…",
@@ -1534,36 +1554,6 @@
           "wordCount": null,
           "title": "Control where your streaming data goes with Outbound Access Protection for Fabric Eventstream",
           "imageUrl": null
-        },
-        {
-          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Rayfin-AMA-Your-top-questions-answered/ba-p/5258804",
-          "author": "JowoMSFT",
-          "description": "Your top questions about Rayfin answered!",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Rayfin-AMA-Your-top-questions-answered/ba-p/5258804",
-          "publishedOn": "2026-07-06T19:00:00.000Z",
-          "wordCount": 6884,
-          "title": "Rayfin AMA: Your top questions answered",
-          "imageUrl": "https://i.ytimg.com/vi/rvP1bpmPE2k/hqdefault.jpg"
-        },
-        {
-          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Runtime-Release-Channels/ba-p/5240330",
-          "author": "ArshadAliTMMBA",
-          "description": "Fabric Runtime Release Channels provide a structured and transparent way for customers to test upcoming runtime changes before they become the default. This feature helps organizations validate their production workloads early with these new changes in early access, avoid unexpected disruptions, and gain better control over Spark runtime upgrades. Instead of receiving silent updates that might break your production workloads, opt in to an early access release channel, test your workloads in a development or staging environment, and confirm compatibility before the update becomes default.",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Runtime-Release-Channels/ba-p/5240330",
-          "publishedOn": "2026-07-06T18:00:00.000Z",
-          "wordCount": 6435,
-          "title": "Fabric Runtime Release Channels",
-          "imageUrl": "https://community.fabric.microsoft.com/t5/image/serverpage/image-id/1353891i19EFA11EA6B060CF?v=v2"
-        },
-        {
-          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Use-sensitivity-labels-to-improve-AI-Agents-accuracy-and/ba-p/5256054",
-          "author": "rusteinberg",
-          "description": "The AI governance challenge As organizations deploy AI agents and skills at scale, they face a real challenge: how does the agent know which data is relevant to a given question? Without guidance, an agent might pull from too many sources, mix contexts inappropriately, or miss important nuances about what data is appropriate for a given scenario.  The challenge is helping AI focus on the right data. Your organization needs AI to give specific, accurate answers grounded in the most relevant data.  The classification you already have can do more Sensitivity labels in Fabric help organizations classify and protect their data based on sensitivity levels such as General, Confidential, or Highly Confidential and Custom label. They are defined in Microsoft Purview and can be applied to Fabric and…",
-          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Use-sensitivity-labels-to-improve-AI-Agents-accuracy-and/ba-p/5256054",
-          "publishedOn": "2026-07-06T16:00:00.000Z",
-          "wordCount": 7000,
-          "title": "Use sensitivity labels to improve AI Agents accuracy and organizational alignment",
-          "imageUrl": "https://community.fabric.microsoft.com/html/assets/fabric_twitter_OG_image.png"
         }
       ]
     },
@@ -2046,6 +2036,16 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/plugins/custom/microsoft/o365/custom-blog-rss?board=EducatorDeveloperBlog&size=100",
       "siteUrl": "https://techcommunity.microsoft.com",
       "articles": [
+        {
+          "id": "https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/microsoft-foundry-for-local-government-what-it-is-what-you-still-own-and-where-t/4573214",
+          "author": "JonEricEubanks",
+          "description": "AI helps staff gather what they need behind the counter. The response reaches the resident only when the municipality is ready to stand behind it.\n\nLocal government needs a supportable way to build secure, governed, maintainable AI services. Microsoft Foundry gives teams one place to start.\nUpdated November 21, 2026, after Microsoft Ignite 2026: Azure AI Search is now Foundry IQ, and a few capabilities moved from preview to general availability. Changes are noted in the sections below.\n\nTL;DR\n\nOne platform, one name: what began as Azure AI Studio and grew into Azure AI Foundry is now Microsoft Foundry.\nFour building blocks: Foundry Models, Foundry Agent Service, Foundry IQ, and Foundry Tools.\nFoundry manages the AI infrastructure. Your team still owns the application, business rules, data,…",
+          "link": "https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/microsoft-foundry-for-local-government-what-it-is-what-you-still-own-and-where-t/4573214",
+          "publishedOn": "2026-12-03T08:00:00.000Z",
+          "wordCount": null,
+          "title": "Microsoft Foundry for Local Government: What It Is, What You Still Own, and Where to Start",
+          "imageUrl": null
+        },
         {
           "id": "https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/i-wanted-gpt-6-1-sol-and-gpt-6-astra-from-microsoft-foundry-inside-t3-code-heres/4575610",
           "author": "suzarilshah",
@@ -3729,16 +3729,6 @@
           "wordCount": 10398,
           "title": "A message broker is only as reliable as the layer you stopped at",
           "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTMzMjU5LXozdnpPcg?revision=1"
-        },
-        {
-          "id": "https://techcommunity.microsoft.com/blog/MessagingonAzureBlog/securing-message-brokers-takes-more-than-turning-off-public-access/4533257",
-          "author": "EldertGrootenboer",
-          "description": "Over the last few years, enterprises have done the hard work of locking down their cloud networks. Public endpoints get switched off. Traffic moves onto private IPs inside a virtual network. Shared secrets get replaced with identities that can be governed and revoked. This is the practical shape of a zero-trust strategy, where you assume breach, never trust, and always verify. It is the right direction, and your messaging infrastructure deserves the same protection as the rest of your estate.\nThe instinct, though, is to treat network security as a single switch. Turn off public access, and you are done. Real deployments are not that simple. A namespace that backs a payment pipeline, a namespace that ingests telemetry from thousands of devices, and a throwaway namespace for a nightly batch …",
-          "link": "https://techcommunity.microsoft.com/blog/MessagingonAzureBlog/securing-message-brokers-takes-more-than-turning-off-public-access/4533257",
-          "publishedOn": "2026-07-06T14:00:00.000Z",
-          "wordCount": null,
-          "title": "Securing message brokers takes more than turning off public access",
-          "imageUrl": null
         }
       ]
     },
@@ -4064,16 +4054,6 @@
           "wordCount": 8026,
           "title": "Azure Monitor Observability Agent goes autonomous (preview)",
           "imageUrl": null
-        },
-        {
-          "id": "https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/export-historical-data-from-log-analytics-workspace-with-export-job-preview/4532425",
-          "author": "YossiY",
-          "description": "Log Analytics Export Job is now available in public preview. It gives you a straightforward way to export historical log data from your workspace to Azure Blob Storage, without writing custom scripts or disrupting live operations. You submit a job including a query, time range, and the service handles the rest asynchronously.\n \nHistorical data had no built-in exit path\nYour Log Analytics workspace accumulates months, sometimes years, of telemetry. That data has real value beyond the workspace: training security models, satisfying compliance requirements, supporting forensic investigations with external tools, or migrating to a new analytics platform. The challenge has always been getting it out.\nLog Analytics supports continuous data export for ongoing ingestion, but that doesn’t help with…",
-          "link": "https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/export-historical-data-from-log-analytics-workspace-with-export-job-preview/4532425",
-          "publishedOn": "2026-07-07T09:53:09.000Z",
-          "wordCount": null,
-          "title": "Export historical data from Log Analytics workspace with Export Job (preview)",
-          "imageUrl": null
         }
       ]
     },
@@ -4240,6 +4220,16 @@
       "siteUrl": "https://techcommunity.microsoft.com",
       "articles": [
         {
+          "id": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/waza-0-42-x-making-agent-evaluations-easier-to-trust/4578750",
+          "author": "spboyer",
+          "description": "Waza evaluates more than skills. You can author repository, CLI, and MCP scenarios and run graded trials against skills, prompts, agent workflows, and custom agents, then inspect the evidence each trial leaves behind.\nRunning an evaluation is only the first step, though. When an agent behaves unexpectedly, I want to know what ran, what evidence came back, and whether I can trust the result.\nThat's the thread connecting Waza 0.42.0, 0.42.1, and 0.42.2. The first release adds production-integration building blocks; the follow-up patches tighten the day-to-day experience and make failures easier to investigate.\nHere's what changed.\nKnow what produced a result\nWaza 0.42.0 adds signed execution provenance. A provenance bundle connects a run's inputs, runtime and model claims, runner image, arti…",
+          "link": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/waza-0-42-x-making-agent-evaluations-easier-to-trust/4578750",
+          "publishedOn": "2026-12-03T10:48:09.000Z",
+          "wordCount": 24296,
+          "title": "Waza 0.42.x: Making agent evaluations easier to trust",
+          "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTc4NzUwLUNrNXdQdw?revision=1"
+        },
+        {
           "id": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/organize-minimal-apis-for-scale-for-large-production-systems/4561377",
           "author": "ck-prabhaker",
           "description": "Tags: ASP.NET Core, ASP.NET Minimal APIs, .NET 10, .NET Architecture, Microservices, Middleware, Dependency Injection, OpenTelemetry, Distributed Systems, Messaging, API Design, Health Checks, Observability, Resilience, Platform Engineering\nAudience: Solution Architects, Principal Engineers, Lead Developers, Platform Engineers, Cloud-Native Application Teams\nTechnologies: ASP.NET Core, .NET 10, Minimal APIs, OpenTelemetry, Distributed Tracing, Health Checks, Dependency Injection\nSummary\nMinimal APIs have been around for a while now. It started out as an alternative to MVC that added a lot of ceremony, which becomes unnecessary unless we are building large scale production grade API backends upfront.\nIn the world of agentic coding, we often start with a small set of APIs and a lean frontend…",
@@ -4338,6 +4328,16 @@
           "wordCount": 14876,
           "title": "From AI Infrastructure to Secure AI Agent Infrastructure with kars",
           "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTUxNTE5LUtrQk1udw?revision=3"
+        },
+        {
+          "id": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/introducing-radius-canvas-visualize-review-and-deploy-applications-in-the-github/4549760",
+          "author": "reshmarahim",
+          "description": "September 3, 2026 - AI can generate thousands of lines of code in minutes. Understanding what it changed across your application, and whether it is ready to deploy, takes far longer. The Microsoft Azure Incubations team announced the public preview of Radius Canvas for the GitHub Copilot app. With Radius, developers can visualize the structure of their modern cloud-native applications, see where code changes impact their applications, and deploy applications across different cloud providers. It gives developers and agents a shared, consistent, visual definition of the application to work from instead of reconstructing it from scattered artifacts on every code change.\nRadius Canvas brings the application’s scattered representation into an application model inside the GitHub Copilot app.\nAI …",
+          "link": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/introducing-radius-canvas-visualize-review-and-deploy-applications-in-the-github/4549760",
+          "publishedOn": "2026-09-02T19:00:00.000Z",
+          "wordCount": 25064,
+          "title": "Introducing Radius Canvas: visualize, review and deploy applications in the GitHub Copilot app",
+          "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTQ5NzYwLUlwU081aw?revision=7"
         },
         {
           "id": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/distributing-agents-to-microsoft-teams-and-microsoft-365-copilot-part-45/4541925",
@@ -4951,6 +4951,16 @@
       "siteUrl": "https://techcommunity.microsoft.com",
       "articles": [
         {
+          "id": "https://techcommunity.microsoft.com/blog/MicrosoftMechanicsBlog/new-high-assurance-account-lifecycle-in-microsoft-entra/4578460",
+          "author": "Zachary-Cavanell",
+          "description": "Pair Verified ID, based on a government-issued or company-issued ID, with Face Check and a liveness test to confirm a real person is behind each request. Require step-up verification for locked-down apps and confidential Microsoft Teams meetings, and let users recover their own accounts with a driver’s license and a face check, then register a new passkey on the spot. \nTrace every verification step in the Microsoft Entra admin center to prove the chain of trust. Stand up ID verification profiles with partners like IDEMIA and Entrust from the Microsoft Security Store, or with your own tenant-issued credentials, and enforce them through Conditional Access. \nAnkur Patel, Partner GPM, Microsoft Entra, shares how to lock down the identity lifecycle against AI-powered impersonation. \nIdentity ve…",
+          "link": "https://techcommunity.microsoft.com/blog/MicrosoftMechanicsBlog/new-high-assurance-account-lifecycle-in-microsoft-entra/4578460",
+          "publishedOn": "2026-12-03T01:08:08.000Z",
+          "wordCount": null,
+          "title": "New High Assurance Account Lifecycle in Microsoft Entra",
+          "imageUrl": null
+        },
+        {
           "id": "https://techcommunity.microsoft.com/blog/MicrosoftMechanicsBlog/introducing-autopilot-your-personal-and-proactive-agent/4575030",
           "author": "Zachary-Cavanell",
           "description": "Autopilot in Microsoft Copilot, a persistent, proactive and personal agent that runs in the cloud, keeps working after you power off your laptop. Describe your goals in plain language, and your Autopilot watches for updates in your channels, tracks commitments, follows up on conversations, runs recurring tasks and drives projects that span weeks across Outlook, Teams, OneDrive and business web apps, pulling you in only for the decisions that need you. @mention it in a Teams thread to draft decision docs and book meetings with your group. \nCommand rollout from the Microsoft 365 admin center with built-in reporting and configuration controls: set who gets access, choose cloud-only or managed-device agent sessions, decide on auto-approval, and track adoption, usage and spend. \nAdam Sheppard, …",
@@ -5379,16 +5389,6 @@
           "wordCount": 7391,
           "title": "Agent Framework’s Orchestration Patterns Reach 1.0",
           "imageUrl": "https://devblogs.microsoft.com/agent-framework/wp-content/uploads/sites/78/2026/06/maf-orchestrations-one-dot-oh.webp"
-        },
-        {
-          "id": "https://devblogs.microsoft.com/agent-framework/?p=5591",
-          "author": "Sergey Menshykh",
-          "description": "You can now give your .NET agents reusable packages of domain expertise – instructions, reference documents, and scripts they load only when a task needs them – through a stable, production-ready API. Agent Skills for .NET in Microsoft Agent Framework has moved out of experimental preview – the [Experimental] attribute is removed and the API […]\nThe post Agent Skills for .NET Is Now Released appeared first on Microsoft Agent Framework.",
-          "link": "https://devblogs.microsoft.com/agent-framework/agent-skills-for-net-is-now-released/",
-          "publishedOn": "2026-07-07T10:03:26.000Z",
-          "wordCount": 7632,
-          "title": "Agent Skills for .NET Is Now Released",
-          "imageUrl": "https://devblogs.microsoft.com/agent-framework/wp-content/uploads/sites/78/2026/07/skills-release-final.webp"
         }
       ]
     },
@@ -5877,6 +5877,21 @@
       "feedUrl": "https://devblogs.microsoft.com/microsoft365dev/feed/",
       "siteUrl": "https://devblogs.microsoft.com/microsoft365dev/",
       "articles": [
+        {
+          "id": "https://devblogs.microsoft.com/microsoft365dev/?p=26581",
+          "author": "Luyao Wang",
+          "description": "Most agents still answer in prose. That suits a quick fact, but not the jobs where people need to compare options, test an assumption or act on a result. Those tasks need something people can interact with, not just read. HTML widgets, now in public preview, let your agent build that inside a Teams conversation, […]\nThe post HTML widgets in Teams: give your agent a canvas, not just a reply appeared first on Microsoft 365 Developer Blog.",
+          "link": "https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply/",
+          "publishedOn": "2026-12-03T23:38:43.000Z",
+          "wordCount": 8406,
+          "title": "HTML widgets in Teams: give your agent a canvas, not just a reply",
+          "enclosure": {
+            "url": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2026/12/Supplier-Intel-Widget-Demo-1.mp4",
+            "length": "5408301",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2026/12/agent-message-format-html-widget-design-samples-large-scaled.webp"
+        },
         {
           "id": "https://devblogs.microsoft.com/microsoft365dev/?p=26538",
           "author": "Steve Pucelik",
