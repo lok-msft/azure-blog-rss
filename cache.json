@@ -3756,6 +3756,16 @@
       "siteUrl": "https://techcommunity.microsoft.com",
       "articles": [
         {
+          "id": "https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/azure-monitor-ingestion-id-for-opentelemetry-is-now-generally-available/4576683",
+          "author": "kelvinamenya",
+          "description": "Today we're announcing the general availability of the Azure Monitor Ingestion ID. You can now send OpenTelemetry Protocol (OTLP) data straight to Azure Monitor from browsers, mobile apps, IoT devices and AI coding agents, with no Microsoft Entra ID setup, tokens or forwarding service.\nWhy it matters\nUntil now, sending OTLP data directly to Azure Monitor meant setting up an identity and acquiring and refreshing access tokens. Many clients can't do that: browsers and mobile apps can't store secrets, IoT devices are hard to provision at scale, and many coding agents and CI tools support OTLP export only. Teams ran proxy collectors just to attach credentials, adding cost and points of failure.\nHow it Works\nThe Azure Monitor Ingestion ID is an identifier associated with a data collection rule.…",
+          "link": "https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/azure-monitor-ingestion-id-for-opentelemetry-is-now-generally-available/4576683",
+          "publishedOn": "2026-12-06T10:47:13.000Z",
+          "wordCount": null,
+          "title": "Azure Monitor Ingestion ID for OpenTelemetry is now generally available",
+          "imageUrl": null
+        },
+        {
           "id": "https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/looking-for-a-managed-opentelemetry-collector-azure-monitor-pipeline-now-does-th/4576014",
           "author": "shayoni_seth",
           "description": "You did the hard part. Your teams instrumented applications, and increasingly, AI agents, with OpenTelemetry, so their logs, metrics, and traces and events aren’t locked to any one vendor’s SDK. In the AI era, those signals do double duty: they help people understand systems and give agents context to investigate and act.\nBut there's a challenge nobody puts on the roadmap: running the collector or gateway tier yourself. Infrastructure to build and scale out. Multiple exporter settings to wrangle into consistency. Credentials, certificates, and buffers to get right (and keep right!) as every new team onboards and ups the stakes, whilst keeping it all secure.\nMany of you have been asking for a managed OpenTelemetry collector. Until now, that layer between your instrumented apps (and agents) …",
@@ -5706,16 +5716,6 @@
           "wordCount": 6834,
           "title": "July Patches for Azure DevOps Server",
           "imageUrl": "https://devblogs.microsoft.com/devops/wp-content/uploads/sites/6/2022/06/HERO.jpg"
-        },
-        {
-          "id": "https://devblogs.microsoft.com/devops/?p=73095",
-          "author": "David Paquette",
-          "description": "TL;DR We bundled an internal Azure Pipelines task extension into a single bundled JavaScript file using esbuild. The task package dropped from tens of megabytes and thousands of files to three files per task ( script.js ,  task.json , and  icon.png ). The change took about 20 lines of build tooling. We measured the payoff across our production pipelines: […]\nThe post Shrinking Azure Pipeline task extensions using esbuild appeared first on Azure DevOps Blog.",
-          "link": "https://devblogs.microsoft.com/devops/shrinking-azure-pipeline-task-extensions-using-esbuild/",
-          "publishedOn": "2026-07-10T14:45:56.000Z",
-          "wordCount": 7961,
-          "title": "Shrinking Azure Pipeline task extensions using esbuild",
-          "imageUrl": "https://devblogs.microsoft.com/devops/wp-content/uploads/sites/6/2018/08/vstsfeature.png"
         }
       ]
     },
