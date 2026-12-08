@@ -2,10 +2,114 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://lok-msft.github.io/azure-blog-rss/index.html</id>
     <title>Azure::Blog::Update</title>
-    <updated>2026-12-07T06:41:17.091Z</updated>
+    <updated>2026-12-08T10:04:41.554Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://lok-msft.github.io/azure-blog-rss/index.html"/>
     <link rel="self" href="https://lok-msft.github.io/azure-blog-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[How to Troubleshoot Azure Functions Blob Trigger Issues]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/how-to-troubleshoot-azure-functions-blob-trigger-issues/4579887</id>
+        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/how-to-troubleshoot-azure-functions-blob-trigger-issues/4579887"/>
+        <updated>2026-12-08T03:21:45.000Z</updated>
+        <summary type="html"><![CDATA[Overview
+Azure Functions Blob Trigger allows you to execute a function automatically when a new or updated blob is detected in an Azure Storage container. It is one of the most widely used triggers in event-driven architectures — powering file processing pipelines, image transformations, data ingestion workflows, and more.
+However, blob trigger issues can be confusing to diagnose because the trigger operates asynchronously and involves multiple internal components working together. When things go wrong, you may experience:
+
+Functions not firing when new blobs are uploaded
+Significant delays  between blob upload and function execution
+Duplicate processing — the same blob triggers the function multiple times
+Blobs being skipped — some files are never processed
+Poison blob loops — a blob repe…]]></summary>
+        <author>
+            <name>vikasgupta5</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure SRE Agent works for hybrid (on-premises) environments]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/azure-sre-agent-works-for-hybrid-on-premises-environments/4580108</id>
+        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/azure-sre-agent-works-for-hybrid-on-premises-environments/4580108"/>
+        <updated>2026-12-08T01:56:27.000Z</updated>
+        <summary type="html"><![CDATA[Introduction
+In the last few months, we’ve spent a lot of time talking with customers. What we have learnt is that many customers are either migrating to the cloud or maintaining their on-premises assets that they need to manage, and they wonder if Azure SRE Agent can be used only for Azure.
+Simply put, Azure SRE Agent can support hybrid environments. Your applications and infrastructure don't have to run entirely in Azure for SRE Agent to help investigate them.
+What matters is context and connectivity. SRE Agent needs a way to access the telemetry, resources, and tools required for an investigation. Depending on your architecture, you can provide that access through Azure Monitor, Azure Arc, MCP-based integrations, private network connectivity, or a combination of them.
+In this post, we'l…]]></summary>
+        <author>
+            <name>MichimuneKohno</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Update Azure Static Web Apps managed Functions v3 to Functions v4]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/update-azure-static-web-apps-managed-functions-v3-to-functions-v4/4580100</id>
+        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/update-azure-static-web-apps-managed-functions-v3-to-functions-v4/4580100"/>
+        <updated>2026-12-08T00:28:07.000Z</updated>
+        <summary type="html"><![CDATA[Azure Functions runtime v3 is a retired runtime. Azure Static Web Apps using Managed Functions APIs that still use Functions v3 should update to Functions v4.  To avoid service disruption, migrate your app to the v4 runtime. 
+Recommended action 
+1. Review the migration guidance to Migrate apps from Azure Functions version 3.x to version 4.x to identify the language-specific preparation and migration steps that apply to your application. 
+2. Confirm supported runtime and language versions in Azure Functions runtime versions, then update applicable language runtimes, extensions, packages, and dependencies. 
+3. Redeploy and validate your Azure Static Web App using your normal workflow, then test the managed API endpoints, triggers, and dependent application workflows. For current managed API runtime options, see Supported languages and runtimes in Azure Static Web Apps.]]></summary>
+        <author>
+            <name>jeffmartinez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Understand how much compute your SQL pools use with SQL Pool Insights (Generally Available)]]></title>
+        <id>https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Understand-how-much-compute-your-SQL-pools-use-with-SQL-Pool/ba-p/5449414</id>
+        <link href="https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Understand-how-much-compute-your-SQL-pools-use-with-SQL-Pool/ba-p/5449414"/>
+        <updated>2026-12-07T22:00:00.000Z</updated>
+        <summary type="html"><![CDATA[When a query in Fabric Data Warehouse runs slower than usual, the first question is usually simple: was the warehouse busy? Until now, Query Insights could tell you whether a SQL pool was under pressure, but not how much of its compute it was actually using. Today, we're adding vnode utilization to queryinsights.sql_pool_insights, now generally available in every Fabric Data Warehouse and SQL analytics endpoint. 
+With three new columns, you can see how many vnodes each SQL pool used, how many it could have used, and whether warm cache vnodes are part of that number. You can query all of it with T-SQL, alongside the query history you already use. 
+What's new 
+queryinsights.sql_pool_insights already shows the configuration and health of the out of the box and custom SQL pools, which runs …]]></summary>
+        <author>
+            <name>Mariyaali</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AzureArchitectureBlog/from-ai-agent-roi-to-value-realization-a-practical-framework-for-scaling-ai-agen/4579946</id>
+        <link href="https://techcommunity.microsoft.com/blog/AzureArchitectureBlog/from-ai-agent-roi-to-value-realization-a-practical-framework-for-scaling-ai-agen/4579946"/>
+        <updated>2026-12-07T21:53:34.000Z</updated>
+        <summary type="html"><![CDATA[Introduction: The Real AI Challenge Begins After Deployment
+In my previous article, AI Agent ROI Framework: From Pilot to Payback, I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial case for adoption.
+As enterprises accelerate their adoption of AI agents, an important question emerges:
+How do organizations ensure that the business value projected during an AI agent investment actually materializes after deployment?
+Building an AI agent that performs well in a controlled pilot is one milestone. Deploying it into enterprise workflows, driving adoption, maintaining performance, managing costs, and delivering measurable business outcomes is an entirely different challenge.
+An ag…]]></summary>
+        <author>
+            <name>Yagneswari</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Your SRE Agent just joined Microsoft Teams]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/your-sre-agent-just-joined-microsoft-teams/4579186</id>
+        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/your-sre-agent-just-joined-microsoft-teams/4579186"/>
+        <updated>2026-12-07T14:38:40.000Z</updated>
+        <summary type="html"><![CDATA[We're happy to announce that Azure SRE Agent now works natively in Microsoft Teams!
+On-call work already happens in Teams. That's where incidents get discussed and where new engineers ask how things work. Now your agent is right there with you, with its own name, its own avatar and a chat you can open like any other. In this post we'll show you what it looks like in Teams first, and then walk through the ten-minute, one-time admin setup.
+What's new
+The agent shows up in Teams as an agent user. It isn't a bot you install from the app catalog, and it isn't a webhook that dumps alerts into a channel. It's a real member of your tenant, with its own name and avatar. Here's what that means day to day:
+
+DM it like a coworker. In a 1:1 chat you just type, with no @mention needed.
+Bring it into gro…]]></summary>
+        <author>
+            <name>puneetguptams</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Multi-Role Azure OpenAI & Microsoft Agent Framework: Orchestration Without Surrendering Control]]></title>
+        <id>https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/multi-role-azure-openai--microsoft-agent-framework-orchestration-without-surrend/4576232</id>
+        <link href="https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/multi-role-azure-openai--microsoft-agent-framework-orchestration-without-surrend/4576232"/>
+        <updated>2026-12-07T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In Part 2 of our technical series on Azure Handwriting Grader Skills, we explore how to orchestrate high-throughput multimodal vision-language models without surrendering engineering control. We demonstrate how to combine multi-role Azure OpenAI model routing with Microsoft Agent Framework (WorkflowBuilder, Executor, WorkflowContext, @handler) to achieve typed, predictable, and auditable grading workflows:
+
+Specialized Deployment Routing: Mapping discrete pipeline phases (spatial annotation, student metadata OCR, synchronous batch grading, and cohort analytics) to dedicated model tiers.
+Synchronous Multi-Image Batching: Demystifying --mode batch vs. --mode item and executing synchronous multi-image requests (responses.create()) within token limits.
+Microsoft Agent Framework Orchestration: …]]></summary>
+        <author>
+            <name>cyruswong</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Azure Monitor Ingestion ID for OpenTelemetry is now generally available]]></title>
         <id>https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/azure-monitor-ingestion-id-for-opentelemetry-is-now-generally-available/4576683</id>
@@ -7773,22 +7877,6 @@ Stage 1 —> Design: Decide What It Can and Cannot Do
 Befo…]]></summary>
         <author>
             <name>supriyas</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beyond the Canvas: The Azure Architecture Diagram Builder Becomes Agent-Ready]]></title>
-        <id>https://techcommunity.microsoft.com/blog/AzureArchitectureBlog/beyond-the-canvas-the-azure-architecture-diagram-builder-becomes-agent-ready/4534590</id>
-        <link href="https://techcommunity.microsoft.com/blog/AzureArchitectureBlog/beyond-the-canvas-the-azure-architecture-diagram-builder-becomes-agent-ready/4534590"/>
-        <updated>2026-07-10T21:40:06.000Z</updated>
-        <summary type="html"><![CDATA[AZURE ARCHITECTURE BLOG · 8 MIN READ
-Author: Arturo Quiroga, Senior Partner Solutions Architect — Microsoft
-
-Two months ago I published From Prompt to Production: Building Azure Architecture Diagrams with AI, introducing the open-source Azure Architecture Diagram Builder. The response was humbling — thousands of you read it, tried the tool, and filed issues and feature requests. A follow-up on how the Well-Architected Framework scoring works went deep on validation.
-You asked, and the tool grew. This post is about what’s new since May — and one change big enough to reframe the whole project: the Azure Architecture Diagram Builder is no longer just an app you click. It’s a partner you chat with, and a tool other agents can call.
-
-TL;DR. Three arcs of new capability: (1) Architecture Chat tu…]]></summary>
-        <author>
-            <name>arturoqu</name>
         </author>
     </entry>
     <entry>
