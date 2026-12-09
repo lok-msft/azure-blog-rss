@@ -2,10 +2,163 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://lok-msft.github.io/azure-blog-rss/index.html</id>
     <title>Azure::Blog::Update</title>
-    <updated>2026-12-08T10:04:41.554Z</updated>
+    <updated>2026-12-09T10:02:58.348Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://lok-msft.github.io/azure-blog-rss/index.html"/>
     <link rel="self" href="https://lok-msft.github.io/azure-blog-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Human-in-the-Loop by Design: Blind Score Review, Cryptographic State Machines, and Isolated Regrades]]></title>
+        <id>https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/human-in-the-loop-by-design-blind-score-review-cryptographic-state-machines-and-/4576238</id>
+        <link href="https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/human-in-the-loop-by-design-blind-score-review-cryptographic-state-machines-and-/4576238"/>
+        <updated>2026-12-09T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In Part 3 of our series on Azure Handwriting Grader Skills, we examine the cryptographic and architectural patterns required to make human oversight mathematically sound and crash-resilient:
+
+The Six-Gate Cryptographic State Machine: Binding every pipeline milestone with SHA-256 digests so that modifying an upstream asset (such as attendance, rubric, or bounding boxes) instantly invalidates downstream approvals.
+Blind Browser Review UI: Eliminating confirmation bias by forcing human reviewers to independently score student responses before revealing the model's suggested marks.
+Atomic Crash-Safe Checkpoints: Persisting intermediate grading batches in keyed JSON files to survive network disruptions or container restarts without duplicating spend.
+Isolated Child Regrading: Re-evaluating disp…]]></summary>
+        <author>
+            <name>cyruswong</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Taking Azure SRE Agent beyond ServiceNow incidents]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/taking-azure-sre-agent-beyond-servicenow-incidents/4580457</id>
+        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/taking-azure-sre-agent-beyond-servicenow-incidents/4580457"/>
+        <updated>2026-12-09T06:50:30.000Z</updated>
+        <summary type="html"><![CDATA[The “Can it do this?” question
+
+
+“Azure SRE Agent is great at investigating incidents, can it also help me with …?”.
+This is a common theme we’ve heard from customers and field engineers alike when they connect the agent to ServiceNow. 
+ 
+Investigating incidents, identifying root cause and mitigating issues is not the only toil organizations are faced with, can SRE Agent help with some of the other tasks teams routinely perform like:
+
+Looking at changes over the week and their approvals
+To and fro with users for details a RITM needs
+Order a laptop for a new hire
+Identify what servers an app depends on
+Keep the CMDB relationship map up to date when resources change.
+Find a known fix or draft an article to document a fix
+and many more...
+
+These seemingly simple yet repetitive tasks take up t…]]></summary>
+        <author>
+            <name>NazeefMallick</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolve GitHub EMU Username Conflicts with Microsoft Entra ID]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/resolve-github-emu-username-conflicts-with-microsoft-entra-id/4576284</id>
+        <link href="https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/resolve-github-emu-username-conflicts-with-microsoft-entra-id/4576284"/>
+        <updated>2026-12-09T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[GitHub Enterprise Managed Users (EMU) has become the default choice for many enterprises that want their developer identities to be fully governed by Microsoft Entra ID. Users are created, updated and deprovisioned through SCIM, and nobody has to manage a separate set of GitHub identities.
+It works really well, until two users end up with the same GitHub username. This scenario can appear in large enterprise environments, and since the remediation is straightforward once the identity mapping is understood, we wanted to share the approach here.
+We will cover two ways of doing it: a controlled manual approach, and a fully automated approach using a Logic App.
+Problem Statement
+With EMU, GitHub does not let users pick their own username. It takes the identifier sent by the identity provider (…]]></summary>
+        <author>
+            <name>shishirgarde</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resolve GitHub EMU Username Conflicts with Microsoft Entra ID]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/resolve-github-emu-username-conflicts-with-microsoft-entra-id/4576284</id>
+        <link href="https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/resolve-github-emu-username-conflicts-with-microsoft-entra-id/4576284"/>
+        <updated>2026-12-09T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[GitHub Enterprise Managed Users (EMU) has become the default choice for many enterprises that want their developer identities to be fully governed by Microsoft Entra ID. Users are created, updated and deprovisioned through SCIM, and nobody has to manage a separate set of GitHub identities.
+It works really well, until two users end up with the same GitHub username. This scenario can appear in large enterprise environments, and since the remediation is straightforward once the identity mapping is understood, we wanted to share the approach here.
+We will cover two ways of doing it: a controlled manual approach, and a fully automated approach using a Logic App.
+Problem Statement
+With EMU, GitHub does not let users pick their own username. It takes the identifier sent by the identity provider (…]]></summary>
+        <author>
+            <name>shishirgarde</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[December patches for Azure DevOps Server]]></title>
+        <id>https://devblogs.microsoft.com/devops/?p=73796</id>
+        <link href="https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/"/>
+        <updated>2026-12-09T01:09:05.000Z</updated>
+        <summary type="html"><![CDATA[We are releasing new patches for our self‑hosted product, Azure DevOps Server. For the best and most secure product experience, customers should run the latest supported release of Azure DevOps Server and apply required updates within the published servicing timelines. Upgrading to a current release may be required for certain security fixes. The most recent […]
+The post December patches for Azure DevOps Server appeared first on Azure DevOps Blog.]]></summary>
+        <author>
+            <name>Gloridel Morales</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Upgrade your declarative workflows for safer, more reliable outbound requests]]></title>
+        <id>https://devblogs.microsoft.com/agent-framework/?p=5936</id>
+        <link href="https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests/"/>
+        <updated>2026-12-08T18:33:05.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft Agent Framework .NET 1.28.0 and Python 1.25.0 change how declarative workflows call HTTP APIs and MCP tools. The .NET 1.29.0 release adds an allowed-host requirement and changes HTTP factory configuration for the .NET MCP handler. If you use these features, update your handler setup when you upgrade. The goal is simple: control which APIs […]
+The post Upgrade your declarative workflows for safer, more reliable outbound requests appeared first on Microsoft Agent Framework.]]></summary>
+        <author>
+            <name>Vincent Biret</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Strengthening security in Microsoft Fabric: Outbound Access Protection expands to more workloads]]></title>
+        <id>https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Strengthening-security-in-Microsoft-Fabric-Outbound-Access/ba-p/5454801</id>
+        <link href="https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Strengthening-security-in-Microsoft-Fabric-Outbound-Access/ba-p/5454801"/>
+        <updated>2026-12-08T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Protecting sensitive data and preventing unauthorized data movement are critical priorities for organizations adopting modern analytics platforms. As organizations bring more data and analytics workloads into Microsoft Fabric, they need consistent security controls across those experiences.
+We recently made OAP for Semantic Models and Reports (Generally Available) and OAP for Paginated reports in preview.
+Workspace Outbound Access Protection (OAP) has expanded across additional Microsoft Fabric workloads and artifacts, bringing stronger data security controls to Real-Time Intelligence, Fabric Maps, Graph, Mirrored Catalogs, and Snowflake databases.
+With this expansion, organizations can extend outbound data protection across more of their Fabric environment, helping reduce data exfiltra…]]></summary>
+        <author>
+            <name>bgautam</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure Event Hubs shortcuts to Fabric eventstreams (Preview)]]></title>
+        <id>https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803</id>
+        <link href="https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803"/>
+        <updated>2026-12-08T17:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Your real-time data is already flowing through Azure Event Hubs. Now you can bring that stream into Microsoft Fabric without creating another copy for the eventstream's default stream. 
+Today, we're announcing Azure Event Hubs shortcuts to eventstreams (Preview) in Microsoft Fabric. A shortcut connects your existing, customer-owned event hub to a Fabric eventstream, making that event hub the eventstream's default stream. You can use Fabric Real-Time Intelligence to process, route, and analyze those events without first copying them into a separate eventstreams default stream. 
+Your existing event hub, connected to Fabric 
+Organizations use Event Hubs to collect application events, operational telemetry, and other streaming data. With the existing Event Hubs source connector, bringing th…]]></summary>
+        <author>
+            <name>ashishchhabria</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Path to Production for Agents: A Practical Framework for Scaling AI Agents with Confidence]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AzureArchitectureBlog/path-to-production-for-agents-a-practical-framework-for-scaling-ai-agents-with-c/4578678</id>
+        <link href="https://techcommunity.microsoft.com/blog/AzureArchitectureBlog/path-to-production-for-agents-a-practical-framework-for-scaling-ai-agents-with-c/4578678"/>
+        <updated>2026-12-08T14:32:44.000Z</updated>
+        <summary type="html"><![CDATA[Across every industry, I am seeing the same pattern: teams can build impressive AI agent pilots quickly, but many struggle to operationalize those agents in production, at scale. Deploying one agent in production may be a cumbersome journey, but what about when you have many more agents in your backlog, or when you enable your non-technical members to build, deploy and share agents across teams?  
+The issue with Agentic AI today is not a lack of innovation , it is the execution discipline across governance, security, architecture, operations, and value realization. 
+In this article, I share the framework we use at Microsoft to help organizations move from experimentation to production in a structured and repeatable way. 
+The Pilot Paradox: Why Promising AI Initiatives Stall 
+Most organizat…]]></summary>
+        <author>
+            <name>adbalasa</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Secure by design: Keep your data in your tenant with SharePoint Embedded – Part 1]]></title>
+        <id>https://devblogs.microsoft.com/microsoft365dev/?p=26607</id>
+        <link href="https://devblogs.microsoft.com/microsoft365dev/secure-by-design-keep-your-data-in-your-tenant-with-sharepoint-embedded/"/>
+        <updated>2026-12-08T14:00:48.000Z</updated>
+        <summary type="html"><![CDATA[When a software vendor (ISV) tells you their application “stores documents in SharePoint Embedded,” the first questions from a security team are predictable. Where does our data live? Can the ISV see it? Could another one of the ISV’s customers reach it? What are we consenting to, and how do we take it back?  The […]
+The post Secure by design: Keep your data in your tenant with SharePoint Embedded – Part 1 appeared first on Microsoft 365 Developer Blog.]]></summary>
+        <author>
+            <name>Steve Pucelik</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A2A Agent for .NET Reaches Release Candidate]]></title>
+        <id>https://devblogs.microsoft.com/agent-framework/?p=5975</id>
+        <link href="https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate/"/>
+        <updated>2026-12-08T11:21:00.000Z</updated>
+        <summary type="html"><![CDATA[You can now connect your .NET applications to remote agents built by other teams, partners, or vendors – on any framework, in any language – through an API that is ready to build on. The A2A Agent (Microsoft.Agents.AI.A2A) in Microsoft Agent Framework has reached Release Candidate. The API is feature-complete and we don’t expect significant […]
+The post A2A Agent for .NET Reaches Release Candidate appeared first on Microsoft Agent Framework.]]></summary>
+        <author>
+            <name>Sergey Menshykh</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Troubleshoot Azure Functions Blob Trigger Issues]]></title>
         <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/how-to-troubleshoot-azure-functions-blob-trigger-issues/4579887</id>
@@ -50,6 +203,16 @@ Recommended action 
 3. Redeploy and validate your Azure Static Web App using your normal workflow, then test the managed API endpoints, triggers, and dependent application workflows. For current managed API runtime options, see Supported languages and runtimes in Azure Static Web Apps.]]></summary>
         <author>
             <name>jeffmartinez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[.NET Framework Security Updates on Azure App Service for Windows]]></title>
+        <id>https://azure.github.io/AppService/2026/12/08/dotnet-framework-security-update-app-service-windows.html</id>
+        <link href="https://azure.github.io/AppService/2026/12/08/dotnet-framework-security-update-app-service-windows.html"/>
+        <updated>2026-12-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Update (8 December 2026): Microsoft released security updates for .NET Framework on 8 December 2026 to address a critical remote code execution vulnerability affecting certain ASP.NET applications. Azure App Service is taking appropriate steps. We are continuing to monitor our services and infrastructure closely. If we discover any issue that requires customer communication, we will communicate through standard channels**.]]></summary>
+        <author>
+            <name>Azure App Service</name>
         </author>
     </entry>
     <entry>
