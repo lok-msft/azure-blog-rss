@@ -2,10 +2,61 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://lok-msft.github.io/azure-blog-rss/index.html</id>
     <title>Azure::Blog::Update</title>
-    <updated>2026-12-09T10:02:58.348Z</updated>
+    <updated>2026-12-10T13:22:54.678Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://lok-msft.github.io/azure-blog-rss/index.html"/>
     <link rel="self" href="https://lok-msft.github.io/azure-blog-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Announcing Azure Durable Task integration for the Vercel AI SDK]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/announcing-azure-durable-task-integration-for-the-vercel-ai-sdk/4579107</id>
+        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/announcing-azure-durable-task-integration-for-the-vercel-ai-sdk/4579107"/>
+        <updated>2026-12-10T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Your AI SDK agents can now survive worker crashes and redeployments, retry flaky tools independently, and wait for human approval without holding worker threads open. The new ai-sdk-azure-durable-task integration connects your TypeScript and JavaScript agents to Azure Durable Task Scheduler.
+The npm package is in public preview, and the official AI SDK documentation and Next.js Cookbook guide are now live on ai-sdk.dev. The Microsoft Learn guide walks through an offline agent on the local emulator, then an authenticated Azure connection. APIs and behavior may change before general availability.
+You keep the agent. The scheduler keeps track of the work.
+Production reliability for the agent you already have
+Keep the progress you have paid for. Completed model steps and durable tool results a…]]></summary>
+        <author>
+            <name>tamirdresher</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Stop Paging Teams at 2am. Let SRE Agent Ask Their Agents.]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/stop-paging-teams-at-2am-let-sre-agent-ask-their-agents-/4580940</id>
+        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/stop-paging-teams-at-2am-let-sre-agent-ask-their-agents-/4580940"/>
+        <updated>2026-12-10T09:48:30.000Z</updated>
+        <summary type="html"><![CDATA[A year ago this month, I wrote Stop Running Runbooks at 3 am: Let Azure SRE Agent Do Your On-Call Grunt Work. Right after it came Extend SRE Agent with MCP and From Vibe Coding to Working App. Each of those posts showed what an SRE Agent can do for the team it works with.  One year later, here's the post I've been waiting to write: SRE Agent now works across teams.
+Your pager goes off. It's 2:07am. Checkout is failing. Gateway, cluster, network: all healthy. So you page the app team. Then the next team. Then the next. By 3:30am, five people are on the bridge. Sound familiar?
+Incidents Cross Teams. On-Call Doesn't.
+Most incidents don't start where they're caused.
+The alert fires on the shared platform, because that's where the traffic enters. The root cause sits two services away, in an app…]]></summary>
+        <author>
+            <name>dchelupati</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Web IQ Auto: From complex questions to cited evidence]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/web-iq-auto-from-complex-questions-to-cited-evidence/4580111</id>
+        <link href="https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/web-iq-auto-from-complex-questions-to-cited-evidence/4580111"/>
+        <updated>2026-12-10T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Building a grounded agent requires more than connecting it to a web search tool. For complex user queries, developers must break down open-ended requests into multiple queries, choose the right web sources per query, coordinate retrieval across multiple web sources, select relevant evidence and decide whether to search again. As information needs vary, this orchestration becomes difficult to build, tune and maintain; repeated model turns also add latency and increase token consumption.  
+Web IQ Auto: Web research orchestrated for your agent 
+WebIQ Auto is the web grounding API that handles web search for your agent. Your agent sends its complete information need to Auto endpoint. Auto breaks down complex questions into focused queries, selects relevant sources, runs searches in parallel an…]]></summary>
+        <author>
+            <name>JayanthJanardhan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Query templates in Fabric data agents: Faster, more consistent answers for SQL and semantic models (Preview)]]></title>
+        <id>https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763</id>
+        <link href="https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763"/>
+        <updated>2026-12-09T18:01:08.000Z</updated>
+        <summary type="html"><![CDATA[Data agents in Microsoft Fabric let people ask questions about their data in plain language. Behind every answer, the agent has to turn that question into the right SQL or DAX query. For new or complex questions, the agent needs to explore the schema, reason about business logic and generate a query. But many of the questions your users ask are not new. They are the same few questions asked repeatedly with different regions, products, or time periods.
+Query templates in Fabric data agents are now in preview for SQL data sources, Power BI semantic models and Eventhouse KQL databases. Query templates are a new kind of example query. Example queries have always helped the agent learn how your questions map to SQL, DAX or KQL. Now they can do more: you can add parameters to turn an example qu…]]></summary>
+        <author>
+            <name>midesa</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Human-in-the-Loop by Design: Blind Score Review, Cryptographic State Machines, and Isolated Regrades]]></title>
         <id>https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/human-in-the-loop-by-design-blind-score-review-cryptographic-state-machines-and-/4576238</id>
@@ -7973,73 +8024,6 @@ AI engineers buildi…]]></summary>
 Multi-model chaos describes the sprawl that emerges when an organization rapidly adopts many large language and foundation models—OpenAI, Anthropic, Meta Llama, Mistral, and a long tail of open-source and fine-tuned variants—across teams and applications without any unifying control plane. Instead of a single governed entry point, each team wires its own keys, endpoints, SDKs, and prompts directly to whichever provider it prefers, leaving the enterprise with a fragmented, duplicated, and largely invisible AI estate. On the cost side, this fragmentation makes spend almost impossible to predict or contain, identical workloads run against premium models when cheaper ones would suffice, token consumption goes unmea…]]></summary>
         <author>
             <name>jisunchoi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[From AI Adoption to AI Governance - Using APIM as the Gateway for Azure AI Foundry]]></title>
-        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/from-ai-adoption-to-ai-governance---using-apim-as-the-gateway-for-azure-ai-found/4536247</id>
-        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/from-ai-adoption-to-ai-governance---using-apim-as-the-gateway-for-azure-ai-found/4536247"/>
-        <updated>2026-07-13T17:45:10.000Z</updated>
-        <summary type="html"><![CDATA[Enterprises move through three phases of AI adoption: evaluating models, building apps and agents, and operationalizing them in production. The first two are easier to accelerate. The third is where governance becomes critical. Once multiple teams share an AI endpoint, leaders need clear answers to practical questions: which model consumed tokens, which team used them, and who is authorized to call it?
-This post shows how to place Azure API Management (APIM) in front of Azure AI Foundry as an AI Gateway, turning a shared endpoint into a governed control point for per-model token visibility, chargeback, and budget alerts — with no changes to client code. It also shows where Azure Front Door and Web Application Firewall (WAF) fit in a secure AI Landing Zone.
-The problem: AI adoption is outpa…]]></summary>
-        <author>
-            <name>abhimittal</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A message broker is only as reliable as the layer you stopped at]]></title>
-        <id>https://techcommunity.microsoft.com/blog/MessagingonAzureBlog/a-message-broker-is-only-as-reliable-as-the-layer-you-stopped-at/4533259</id>
-        <link href="https://techcommunity.microsoft.com/blog/MessagingonAzureBlog/a-message-broker-is-only-as-reliable-as-the-layer-you-stopped-at/4533259"/>
-        <updated>2026-07-13T14:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Reliability is easy to reduce to a single number. You find the SLA, you put it on a slide, and you move on. But a service-level agreement describes an outcome, not the set of decisions that produce it. The same Azure Service Bus namespace can keep running when a single server fails, survive the loss of an entire datacenter, or stay available through a regional outage, and which of those is true depends on choices you make, not on a percentage you read. Reliability is a stack of layers you compose to fit the workload, and the only real mistake is stopping at a layer below what the workload needs.
-That framing matters because the failures you are protecting against are not all the same size. A single host can fail. A whole availability zone can lose power. An entire region can go dark in a w…]]></summary>
-        <author>
-            <name>EldertGrootenboer</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Build and Deploy Your First AI Agent with Microsoft Foundry Toolkit]]></title>
-        <id>https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/build-and-deploy-your-first-ai-agent-with-microsoft-foundry-toolkit/4534920</id>
-        <link href="https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/build-and-deploy-your-first-ai-agent-with-microsoft-foundry-toolkit/4534920"/>
-        <updated>2026-07-13T07:53:38.000Z</updated>
-        <summary type="html"><![CDATA[Click here for the full lab.
-
- 
-What if every incident report, pipeline failure, or security alert could be instantly rewritten for a non-technical audience? In this post, you'll build an "Explain Like I'm an Executive" agent, a hosted AI agent that takes dense technical input and produces plain-English executive summaries, using the Microsoft Foundry Toolkit for VS Code.
-By the end, you'll have a working agent you can test locally and deploy to the cloud with a single click.
-What You'll Build
-The agent follows a simple flow:
-
-Under the hood it uses:
-
-Microsoft Agent Framework - for agent logic and structure
-Foundry Toolkit for VS Code - to scaffold, test, and deploy
-An AI model (e.g., gpt-4.1-mini) - to generate the summaries
-
-The final output always follows a structured format:
-Executive…]]></summary>
-        <author>
-            <name>bethanyjep</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The AI Agent Lifecycle: A Simple Guide]]></title>
-        <id>https://techcommunity.microsoft.com/blog/AzureArchitectureBlog/the-ai-agent-lifecycle-a-simple-guide/4535729</id>
-        <link href="https://techcommunity.microsoft.com/blog/AzureArchitectureBlog/the-ai-agent-lifecycle-a-simple-guide/4535729"/>
-        <updated>2026-07-13T00:52:49.000Z</updated>
-        <summary type="html"><![CDATA[The Bigger Picture
-Building an AI agent is fundamentally different from building traditional software.
-With a website or application, teams typically design, develop, test, and release. Once deployed, the focus shifts primarily to maintenance and feature enhancements. AI agents operate differently. They don't just execute predefined instructions they interpret information, reason, and make decisions.
-In banking, those decisions can influence customer experiences, operational efficiency, compliance outcomes, and risk management. As a result, deploying an AI agent is not the finish line; it's the beginning of an ongoing process of learning, monitoring, and improvement.
-The lifecycle of an enterprise AI agent reflects this reality.
- 
-
- 
-Stage 1 —> Design: Decide What It Can and Cannot Do
-Befo…]]></summary>
-        <author>
-            <name>supriyas</name>
         </author>
     </entry>
     <entry>
