@@ -2,10 +2,83 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://lok-msft.github.io/azure-blog-rss/index.html</id>
     <title>Azure::Blog::Update</title>
-    <updated>2026-12-10T13:22:54.678Z</updated>
+    <updated>2026-12-11T13:57:57.797Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://lok-msft.github.io/azure-blog-rss/index.html"/>
     <link rel="self" href="https://lok-msft.github.io/azure-blog-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Fail-Closed Cost Governance: Retail Price Verification, Token Accounting, and Scoped Caching]]></title>
+        <id>https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/fail-closed-cost-governance-retail-price-verification-token-accounting-and-scope/4576243</id>
+        <link href="https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/fail-closed-cost-governance-retail-price-verification-token-accounting-and-scope/4576243"/>
+        <updated>2026-12-11T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In Part 4 of our technical series on Azure Handwriting Grader Skills, we break down the engineering of a fail-closed cost governance system:
+
+Live Unauthenticated Price Discovery: Querying Microsoft's public Retail Prices API (prices.azure.com) across ARM regions and deployment types without transmitting keys, endpoints, or student data.
+The Runtime RunPricingVerifier Latch: An immutable execution gate that calculates configuration fingerprints and halts execution before any model call if pricing attestation is missing or invalid.
+Token Accounting and Prompt Caching: Measuring exact input, cached, output, and cache-write tokens to maximize Azure OpenAI prompt-caching cost reductions (up to 50–80%).
+Honest Partial Run Accounting: Recording unpriced tools and free-tier resources with explici…]]></summary>
+        <author>
+            <name>cyruswong</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Beyond RAG: Building a Governed Multi-Agent Support Assistant on Azure]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/beyond-rag-building-a-governed-multi-agent-support-assistant-on-azure/4575898</id>
+        <link href="https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/beyond-rag-building-a-governed-multi-agent-support-assistant-on-azure/4575898"/>
+        <updated>2026-12-11T05:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Support engineers rarely lack information. More often, the information is scattered across wiki pages, runbooks, configuration tables, and live telemetry. Finding the right page is only the beginning: the engineer still needs to interpret it, identify missing context, and distinguish a documented procedure from the current state of a service.
+Our L1 support project addresses that problem with a conversational assistant on Azure. It combines retrieval-augmented generation (RAG), a reusable multi-agent triage component, and explicitly confirmed operational diagnostics.
+The central design principle is straightforward: let models interpret questions and organize evidence, while application code controls access, execution boundaries, and what reaches the user. The result is a support architectu…]]></summary>
+        <author>
+            <name>risthakur1213</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Share ontologies across organizations with IQ Sharing (Preview)]]></title>
+        <id>https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Share-ontologies-across-organizations-with-IQ-Sharing-Preview/ba-p/5464304</id>
+        <link href="https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Share-ontologies-across-organizations-with-IQ-Sharing-Preview/ba-p/5464304"/>
+        <updated>2026-12-10T21:04:47.000Z</updated>
+        <summary type="html"><![CDATA[Organizations everywhere are deploying agents to boost productivity. To turn data into reliable insights, those agents need context: what each entity represents and how entities relate to each other. The people who produce the data understand that meaning best, so they need a way to define it and share it along with the data. Today, IQ Sharing in Microsoft Fabric makes that possible. Producers can now share ontologies with recipients in other organizations, so the business context that makes data useful goes wherever the data goes.
+IQ Sharing is the Fabric capability for sharing data and context across tenants. A data producer creates a Share to choose what to share and who can receive it. They then share an invitation link to access the share. When a recipient accepts the invitation, Fab…]]></summary>
+        <author>
+            <name>shiv_narayanan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft]]></title>
+        <id>https://devblogs.microsoft.com/microsoft365dev/?p=26187</id>
+        <link href="https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft/"/>
+        <updated>2026-12-10T20:00:03.000Z</updated>
+        <summary type="html"><![CDATA[Office.js is now available from a new CDN endpoint on the .microsoft domain with more secure defaults, helping simplify allow list coordination with IT admins and making it easier to deploy add-ins to enterprise customers.
+The post Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft appeared first on Microsoft 365 Developer Blog.]]></summary>
+        <author>
+            <name>Office Extensibility team</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Still Running Your Devices Like It's 2014? An MQTT v5 Wake-Up Call from Azure Event Grid]]></title>
+        <id>https://techcommunity.microsoft.com/blog/MessagingonAzureBlog/still-running-your-devices-like-its-2014-an-mqtt-v5-wake-up-call-from-azure-even/4580234</id>
+        <link href="https://techcommunity.microsoft.com/blog/MessagingonAzureBlog/still-running-your-devices-like-its-2014-an-mqtt-v5-wake-up-call-from-azure-even/4580234"/>
+        <updated>2026-12-10T18:11:53.000Z</updated>
+        <summary type="html"><![CDATA[Your devices can do far more than "publish and hope." The Azure Event Grid MQTT broker supports MQTT v5 today, with expiring commands, built-in request-response, clear error codes and load-balanced consumers, all on a fully managed service. Here's a refresher, a connected-city story that ties it all together, and ten minutes of things to try.
+Who this is for: IoT and integration architects, platform engineers and developers who connect cars, chargers, buildings, machines or apps to the cloud.
+The year your protocol stopped growing
+There were about 21.1 billion connected IoT devices in the world at the end of 2025, according to IoT Analytics’ State of Enterprise IoT research. Many of them still talk MQTT 3.1.1, a standard from 2014. It works. But it leaves your team writing code to answer q…]]></summary>
+        <author>
+            <name>Connected-Seth</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Freehand: What if the model managed it’s own context?]]></title>
+        <id>https://devblogs.microsoft.com/agent-framework/?p=5995</id>
+        <link href="https://devblogs.microsoft.com/agent-framework/freehand-with-maf/"/>
+        <updated>2026-12-10T15:15:07.000Z</updated>
+        <summary type="html"><![CDATA[Most coding agents come with a growing collection of tools, reminders, and workflow rules. Freehand, a project from Microsoft researchers, asks how much of that machinery a capable model actually needs. Its answer is deliberately small: one bash tool, an editable conversation file, and a meter showing time, tokens, and cost. The model decides how […]
+The post Freehand: What if the model managed it’s own context? appeared first on Microsoft Agent Framework.]]></summary>
+        <author>
+            <name>Eduard van Valkenburg</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Announcing Azure Durable Task integration for the Vercel AI SDK]]></title>
         <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/announcing-azure-durable-task-integration-for-the-vercel-ai-sdk/4579107</id>
@@ -44,6 +117,26 @@ Web IQ Auto: Web research orchestrated for your agent 
 WebIQ Auto is the web grounding API that handles web search for your agent. Your agent sends its complete information need to Auto endpoint. Auto breaks down complex questions into focused queries, selects relevant sources, runs searches in parallel an…]]></summary>
         <author>
             <name>JayanthJanardhan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[React2Shell Security Update for Azure Static Web Apps]]></title>
+        <id>https://azure.github.io/AppService/2026/12/10/React2Shell-Security-Update-for-Azure-Static-Web-Apps.html</id>
+        <link href="https://azure.github.io/AppService/2026/12/10/React2Shell-Security-Update-for-Azure-Static-Web-Apps.html"/>
+        <updated>2026-12-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CVE-2025-55182 (React2Shell), a critical remote code execution vulnerability affecting React Server Components and frameworks that use them, including Next.js, was disclosed in December 2025. If your Azure Static Web Apps application still runs an affected version, update it as soon as possible. Azure Static Web Apps is taking additional steps to help protect customers, but these do not replace application updates.]]></summary>
+        <author>
+            <name>Azure App Service</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure App Service Community Standup: Ignite 2026 Recap]]></title>
+        <id>https://azure.github.io/AppService/2026/12/10/app-service-ignite-2026-standup-recap.html</id>
+        <link href="https://azure.github.io/AppService/2026/12/10/app-service-ignite-2026-standup-recap.html"/>
+        <updated>2026-12-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Getting an app online is one job; keeping it secure and available is another. In the December Azure App Service Community Standup: Azure App Service Ignite 2026 Recap, the team showed how App Service can take on more of both, from hosting a component for end-to-end testing to managing platform updates and regional replicas.]]></summary>
+        <author>
+            <name>Azure App Service</name>
         </author>
     </entry>
     <entry>
@@ -7932,98 +8025,6 @@ Designing smart AI workflows is arguably one of the most creative and enjoyable 
 To solve this giant prompt problem, I built a hands-on multi-agent workshop. Today, we are looking at how you can use the Foundry Toolkit for VS Code alongside the project blueprints I designed to build, debug, and deploy specialize…]]></summary>
         <author>
             <name>ShivamGoyal</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Give your AI agent two memories with Azure App Service]]></title>
-        <id>https://azure.github.io/AppService/2026/07/15/give-your-ai-agent-two-memories.html</id>
-        <link href="https://azure.github.io/AppService/2026/07/15/give-your-ai-agent-two-memories.html"/>
-        <updated>2026-07-15T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Agents feel continuous only when they can operate across two very different time horizons. They need the recent turns that make the current conversation coherent, and they need a smaller set of durable facts that can follow an authenticated user into a new conversation.]]></summary>
-        <author>
-            <name>Azure App Service</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Orchestrate Azure Container Apps Jobs with Apache Airflow]]></title>
-        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/orchestrate-azure-container-apps-jobs-with-apache-airflow/4534607</id>
-        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/orchestrate-azure-container-apps-jobs-with-apache-airflow/4534607"/>
-        <updated>2026-07-14T21:41:26.000Z</updated>
-        <summary type="html"><![CDATA[Azure Container Apps (ACA) Jobs are a great way to run work that starts, does something, and finishes: nightly batch, data processing, ETL, ML scoring, report generation. They scale to zero, bill per execution, and run any container you give them.
-But the moment your "one job" becomes "a set of jobs that depend on each other," a gap appears:
-
-How do I run twenty jobs in parallel, wait for all of them, then run one more job only if they all succeeded — and retry just the one that failed?
-
-A single ACA Job can't express that on its own. What you're describing is an orchestrator, and the most widely adopted one in the data world is Apache Airflow.
-This post introduces two open-source templates that connect the two, so Airflow becomes the brain and ACA Jobs become the muscle. Pick the one that…]]></summary>
-        <author>
-            <name>hetvip</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New agentic platform in Dynamics 365 for Sales and Service]]></title>
-        <id>https://techcommunity.microsoft.com/blog/MicrosoftMechanicsBlog/new-agentic-platform-in-dynamics-365-for-sales-and-service/4536953</id>
-        <link href="https://techcommunity.microsoft.com/blog/MicrosoftMechanicsBlog/new-agentic-platform-in-dynamics-365-for-sales-and-service/4536953"/>
-        <updated>2026-07-14T15:58:54.000Z</updated>
-        <summary type="html"><![CDATA[Ask a question and pull a grounded answer straight from your CRM and your calendar. Hand a prompt to Copilot Cowork and walk away with updated records, a finished presentation, and a drafted email, ready before your next meeting. Auto-fill a case description as you work, and walk into every quality review already scored against your team’s framework. 
-Eric Boocock, Dynamics 365 Principal Program Manager, shares how these agents move with you from first prospect touch to case resolution, right inside the apps you work in every day. Along the way, he explains the mechanics of how everything works and your options to customize the experience with your own skills and instructions.
-Flag risks. Surface next steps. 
-
-The Sales Qualification and Sales Opportunity Agents in Dynamics 365 turn raw le…]]></summary>
-        <author>
-            <name>Zachary-Cavanell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building Agents for Teams: Turning conversations into outcomes]]></title>
-        <id>https://devblogs.microsoft.com/microsoft365dev/?p=25957</id>
-        <link href="https://devblogs.microsoft.com/microsoft365dev/building-agents-for-teams-turning-conversations-into-outcomes/"/>
-        <updated>2026-07-14T15:56:40.000Z</updated>
-        <summary type="html"><![CDATA[The Microsoft Teams platform mission is to build the best collaborative platform in the world. We want to make it easy for developers to build agents that participate seamlessly in chats, channels, and meetings, helping teams turn ideas into action in real time. By bringing agents directly into the places where collaboration happens, we can […]
-The post Building Agents for Teams: Turning conversations into outcomes appeared first on Microsoft 365 Developer Blog.]]></summary>
-        <author>
-            <name>Joey Glocke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building AI Agents from Zero to Production]]></title>
-        <id>https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/building-ai-agents-from-zero-to-production/4536529</id>
-        <link href="https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/building-ai-agents-from-zero-to-production/4536529"/>
-        <updated>2026-07-14T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Building AI Agents from Zero to Production
-Most agent demos stop at "it answered my question." Production doesn't. The gap between a notebook that calls an LLM and a governed, observable, multi-agent system your organisation can actually depend on is where real engineering happens, evaluation, deployment, data sovereignty, tool governance, and cross-team interoperability.
-Microsoft's open-source course Building AI Agents from Zero to Production walks that entire arc in seven lessons, using one realistic use case and the Microsoft Agent Framework (MAF) plus Microsoft Foundry. This post is a developer-focused tour of what it teaches, the architecture decisions behind each stage, and the code patterns that matter when you move from prototype to production.
-Who this is for
-
-AI engineers buildi…]]></summary>
-        <author>
-            <name>Lee_Stott</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building AI Agents from Zero to Production]]></title>
-        <id>https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/building-ai-agents-from-zero-to-production/4536529</id>
-        <link href="https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/building-ai-agents-from-zero-to-production/4536529"/>
-        <updated>2026-07-14T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Building AI Agents from Zero to Production
-Most agent demos stop at "it answered my question." Production doesn't. The gap between a notebook that calls an LLM and a governed, observable, multi-agent system your organisation can actually depend on is where real engineering happens, evaluation, deployment, data sovereignty, tool governance, and cross-team interoperability.
-Microsoft's open-source course Building AI Agents from Zero to Production walks that entire arc in seven lessons, using one realistic use case and the Microsoft Agent Framework (MAF) plus Microsoft Foundry. This post is a developer-focused tour of what it teaches, the architecture decisions behind each stage, and the code patterns that matter when you move from prototype to production.
-Who this is for
-
-AI engineers buildi…]]></summary>
-        <author>
-            <name>Lee_Stott</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[From Multi-Model Chaos to a Governed AI Gateway: Cost Optimization on Azure]]></title>
-        <id>https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/from-multi-model-chaos-to-a-governed-ai-gateway-cost-optimization-on-azure/4531729</id>
-        <link href="https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/from-multi-model-chaos-to-a-governed-ai-gateway-cost-optimization-on-azure/4531729"/>
-        <updated>2026-07-14T04:15:00.000Z</updated>
-        <summary type="html"><![CDATA[What is Multi-Model Chaos, and what cost and security challenges does it pose? 
-Multi-model chaos describes the sprawl that emerges when an organization rapidly adopts many large language and foundation models—OpenAI, Anthropic, Meta Llama, Mistral, and a long tail of open-source and fine-tuned variants—across teams and applications without any unifying control plane. Instead of a single governed entry point, each team wires its own keys, endpoints, SDKs, and prompts directly to whichever provider it prefers, leaving the enterprise with a fragmented, duplicated, and largely invisible AI estate. On the cost side, this fragmentation makes spend almost impossible to predict or contain, identical workloads run against premium models when cheaper ones would suffice, token consumption goes unmea…]]></summary>
-        <author>
-            <name>jisunchoi</name>
         </author>
     </entry>
     <entry>
