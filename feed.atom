@@ -2,10 +2,32 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://lok-msft.github.io/azure-blog-rss/index.html</id>
     <title>Azure::Blog::Update</title>
-    <updated>2026-12-11T13:57:57.797Z</updated>
+    <updated>2026-12-12T13:55:21.354Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://lok-msft.github.io/azure-blog-rss/index.html"/>
     <link rel="self" href="https://lok-msft.github.io/azure-blog-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Design an Adaptable Multi-Region Azure Platform]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AzureArchitectureBlog/design-an-adaptable-multi-region-azure-platform/4566372</id>
+        <link href="https://techcommunity.microsoft.com/blog/AzureArchitectureBlog/design-an-adaptable-multi-region-azure-platform/4566372"/>
+        <updated>2026-12-11T16:55:00.000Z</updated>
+        <summary type="html"><![CDATA[Many organizations build their Azure landing zones around a small, fixed set of regions: typically a primary region and a disaster recovery (DR) region, mirroring traditional datacenter and colocation design. That works while demand and placement requirements stay predictable. It becomes less adaptable as business expansion, data boundaries, service and AI availability, latency requirements, and other regional conditions evolve.
+When that happens, a new region shouldn’t mean a new long platform landing-zones project. If you already run Azure landing zones, most of what a new region needs already exists: the governance, identity, policy, automation, and operating model. This post shows how to reuse that foundation so additional regions become qualified options that workloads can use selecti…]]></summary>
+        <author>
+            <name>Shweta_Rohilla</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reduce PAT usage in Azure DevOps: 2026 refresh]]></title>
+        <id>https://devblogs.microsoft.com/devops/?p=73804</id>
+        <link href="https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/"/>
+        <updated>2026-12-11T15:19:49.000Z</updated>
+        <summary type="html"><![CDATA[Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization policy previewed in that post has shipped, so administrators can now block PAT creation for everyone outside an allowlist. Global PATs are also being retired and stop working on January 27, 2027. Personal access […]
+The post Reduce PAT usage in Azure DevOps: 2026 refresh appeared first on Azure DevOps Blog.]]></summary>
+        <author>
+            <name>Josef Sin</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Fail-Closed Cost Governance: Retail Price Verification, Token Accounting, and Scoped Caching]]></title>
         <id>https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/fail-closed-cost-governance-retail-price-verification-token-accounting-and-scope/4576243</id>
@@ -31,6 +53,16 @@ Our L1 support project addresses that problem with a conversational assistant on
 The central design principle is straightforward: let models interpret questions and organize evidence, while application code controls access, execution boundaries, and what reaches the user. The result is a support architectu…]]></summary>
         <author>
             <name>risthakur1213</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[IIS Security Updates on Azure App Service for Windows]]></title>
+        <id>https://azure.github.io/AppService/2026/12/11/iis-security-update-app-service-windows.html</id>
+        <link href="https://azure.github.io/AppService/2026/12/11/iis-security-update-app-service-windows.html"/>
+        <updated>2026-12-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Update (11 December 2026): The IIS security update for CVE-2026-105519 has been applied across the App Service for Windows platform. Additional front-end protections are in place. Restart your application to ensure it runs with the updated components.]]></summary>
+        <author>
+            <name>Azure App Service</name>
         </author>
     </entry>
     <entry>
@@ -7952,79 +7984,6 @@ Without a shared foundation, each service team ended up solving the same problem
 What Microsoft 365 needed was a hosting experience that could absorb operational complexity centrally so product tea…]]></summary>
         <author>
             <name>Suma SaganeGowda</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[From Policy to Proof: Governing AI to Scale Human Ambition and Machine Intelligence]]></title>
-        <id>https://techcommunity.microsoft.com/blog/AzureArchitectureBlog/from-policy-to-proof-governing-ai-to-scale-human-ambition-and-machine-intelligen/4535137</id>
-        <link href="https://techcommunity.microsoft.com/blog/AzureArchitectureBlog/from-policy-to-proof-governing-ai-to-scale-human-ambition-and-machine-intelligen/4535137"/>
-        <updated>2026-07-15T19:51:51.000Z</updated>
-        <summary type="html"><![CDATA[Enterprises are moving from AI experiments to AI in production. Copilots are in the flow of daily work, custom applications are built on foundation models, and autonomous agents are beginning to take actions on behalf of the business. As organizations combine human ambition with machine intelligence, trust becomes the defining requirement for scaling AI responsibly and realizing AI's full potential. 
-That shift changes the governance question from "can we use AI responsibly?" to a harder one: "can we prove, continuously, that every AI system and agent in our estate is safe, compliant, observable, and accountable?" 
-The organizations getting this right have stopped treating governance as a static document that lives in a policy binder. They treat it as an operating system: a connected set o…]]></summary>
-        <author>
-            <name>manasa_ramalinga</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Give your AI agent two memories with Azure App Service]]></title>
-        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/give-your-ai-agent-two-memories-with-azure-app-service/4537400</id>
-        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/give-your-ai-agent-two-memories-with-azure-app-service/4537400"/>
-        <updated>2026-07-15T17:23:43.000Z</updated>
-        <summary type="html"><![CDATA[Agents feel continuous only when they can operate across two very different time horizons. They need the recent turns that make the current conversation coherent, and they need a smaller set of durable facts that can follow an authenticated user into a new conversation.
-This sample implements both horizons on Azure App Service with Microsoft Agent Framework, Azure Managed Redis, Azure Cosmos DB for NoSQL vector search, and Azure OpenAI. It is deployed and available as a complete reference implementation with a browser UI, deterministic local mode, tests, Bicep, and Azure Developer CLI support.
-Sample: github.com/seligj95/app-service-agent-memory
-Why one memory store is not enough
-Conversation history is ordered, session-specific, frequently updated, and naturally short-lived. The agent nee…]]></summary>
-        <author>
-            <name>jordanselig</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Agent Skills for Python Is Now Released]]></title>
-        <id>https://devblogs.microsoft.com/agent-framework/?p=5642</id>
-        <link href="https://devblogs.microsoft.com/agent-framework/agent-skills-for-python-is-now-released/"/>
-        <updated>2026-07-15T17:15:19.000Z</updated>
-        <summary type="html"><![CDATA[Your Python agents can now pick up reusable bundles of domain expertise (instructions, reference material, and scripts that load only when a task calls for them) through a stable, production-ready API. Agent Skills for Python in Microsoft Agent Framework is stable and shipping: the core skills API has no experimental gate, so you can rely […]
-The post Agent Skills for Python Is Now Released appeared first on Microsoft Agent Framework.]]></summary>
-        <author>
-            <name>Giles Odigwe</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Public Preview: Advanced platform metrics in Azure Monitor]]></title>
-        <id>https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/public-preview-advanced-platform-metrics-in-azure-monitor/4536983</id>
-        <link href="https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/public-preview-advanced-platform-metrics-in-azure-monitor/4536983"/>
-        <updated>2026-07-15T14:09:12.000Z</updated>
-        <summary type="html"><![CDATA[We are excited to announce the Public Preview of advanced platform metrics for Azure Monitor, delivering more granular telemetry to help customers monitor and optimize their workloads more effectively. This new capability builds on Azure Monitor platform metrics, which continue to provide broad insight into the health, activity, and consumption of Azure resources. Advanced platform metrics add finer-grained signals, helping customers pinpoint changes and trends within resources more quickly and accurately.
-Azure Storage is the first Azure resource to provide advanced platform metrics to customers. Today, Azure Storage users rely on platform metrics to understand overall storage account trends, but this account-level telemetry does not always show what is driving change. For example, a stor…]]></summary>
-        <author>
-            <name>alyssaschimm</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Load testing Copilot Studio agents with Locust and Azure Load Testing]]></title>
-        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/load-testing-copilot-studio-agents-with-locust-and-azure-load-testing/4535445</id>
-        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/load-testing-copilot-studio-agents-with-locust-and-azure-load-testing/4535445"/>
-        <updated>2026-07-15T09:47:26.000Z</updated>
-        <summary type="html"><![CDATA[A conversational agent doesn't answer like an API. You send one message. The server returns 200 OK. And then nothing happens. The real answer is still coming, streaming back over a WebSocket as one reply or several. It might take two seconds, or three minutes while the agent thinks, calls a tool, or even builds another agent. So how do you load test an answer that isn't ready when the request says it is?
-This post builds that test — and one 30-minute run answered it: 253 conversations and 3,212 requests with zero failures, including an agent-creation turn that took 8.68 seconds to reply and 163.71 seconds to finish.
-Why load test a Copilot Studio agent
-Conversational agents built with Copilot Studio run on a platform that automatically scales to support increases in demand and load, as doc…]]></summary>
-        <author>
-            <name>Krishna-Roy</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a Fully Managed Multi-Agent Pipeline with Microsoft Foundry]]></title>
-        <id>https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/building-a-fully-managed-multi-agent-pipeline-with-microsoft-foundry/4533757</id>
-        <link href="https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/building-a-fully-managed-multi-agent-pipeline-with-microsoft-foundry/4533757"/>
-        <updated>2026-07-15T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Hey everyone! I am Shivam Goyal, a Microsoft MVP, and I am super excited to share a workshop I created that is going to save you a massive amount of time.
-Designing smart AI workflows is arguably one of the most creative and enjoyable parts of engineering. Trying to force a single, massive prompt to execute a complex, multi-step business pipeline perfectly? Not so much. We have all been there: you write a giant prompt to handle a multi-step task, only for the AI to get confused, miss critical details, and give completely different answers every time you run it.
-To solve this giant prompt problem, I built a hands-on multi-agent workshop. Today, we are looking at how you can use the Foundry Toolkit for VS Code alongside the project blueprints I designed to build, debug, and deploy specialize…]]></summary>
-        <author>
-            <name>ShivamGoyal</name>
         </author>
     </entry>
     <entry>
