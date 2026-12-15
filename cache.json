@@ -6,6 +6,56 @@
       "siteUrl": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/bg-p/fbc_fabricupdatesblogs",
       "articles": [
         {
+          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-semantic-model-four-ways-to-ask-Bringing-governed-Power-BI/ba-p/5425752",
+          "author": "farhansoomro",
+          "description": "The Power BI semantic model has long been the heart of modern analytics. As natural-language querying becomes a practical way for people to explore data, that model has another role: providing business context to AI.\r\nFigure: A governed Power BI semantic model supports four conversational experiences for different audiences and workflows.\r\nA question such as, “How did revenue change last quarter?” sounds simple. Answering it correctly requires more than locating a revenue column. The system must understand which measure defines revenue, which calendar defines “last quarter,” how the data relates to products and regions, and what the person asking is allowed to see.\r\nThat is why the semantic model matters. It brings measures, relationships, descriptions, and security rules together in a reu…",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-semantic-model-four-ways-to-ask-Bringing-governed-Power-BI/ba-p/5425752",
+          "publishedOn": "2026-12-15T18:00:00.000Z",
+          "wordCount": null,
+          "title": "One semantic model, four ways to ask: Bringing governed Power BI data to AI",
+          "imageUrl": null
+        },
+        {
+          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-stream-to-many-tables-Simplifying-event-routing-with-Schema/ba-p/5466591",
+          "author": "arindamc",
+          "description": "If you build streaming pipelines, you've likely encountered streams that carry multiple types of events. An IoT gateway sends thermostat readings, badge scans, and occupancy counts. An order management system emits orders, payments, and shipment updates. A master data change feed carries organizations, practitioners, and locations.\r\nCombining related event types into a single stream is a common architectural pattern. It simplifies publishing, reduces infrastructure overhead, and allows related business events to flow through a common channel.\r\nHowever, sharing a stream doesn't mean sharing a schema. Each event type may have a different structure, represent a different business entity, and require different processing logic.\r\nFor data engineers, this creates a familiar set of challenges:\r\n\r…",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-stream-to-many-tables-Simplifying-event-routing-with-Schema/ba-p/5466591",
+          "publishedOn": "2026-12-15T17:00:00.000Z",
+          "wordCount": null,
+          "title": "One stream to many tables: Simplifying event routing with Schema-aware Eventstreams (Preview)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414",
+          "author": "ramshukla",
+          "description": "Point Snowflake, PyIceberg, and other Iceberg readers at your existing tables through OneLake shortcuts, with no data copies and no changes to your source files.\r\nYour Iceberg tables may already live in Amazon S3, Azure Data Lake Storage, or Google Cloud Storage. You want to read them through OneLake without making another copy or maintaining a second set of metadata.\r\nWith Iceberg path rewriting for OneLake shortcuts now generally available, you can create a shortcut to an existing Iceberg table, point a reader such as Snowflake or PyIceberg at it, and OneLake takes care of the rest. It rewrites the file references embedded in the table’s metadata as the metadata is read, so subsequent reads continue through OneLake. Your original files are never modified.\r\nWhy shortcuts alone weren’t eno…",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Iceberg-path-rewriting-for-OneLake-shortcuts-Generally-Available/ba-p/5464414",
+          "publishedOn": "2026-12-14T20:00:00.000Z",
+          "wordCount": null,
+          "title": "Iceberg path rewriting for OneLake shortcuts (Generally Available)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-a-User-Data-Function-to-publish-Business-Events-from-Real/ba-p/5410769",
+          "author": "robece-msft",
+          "description": "Business events are most useful when they represent meaningful application conditions, such as a sales proposal that requires approval, an order that passes validation, or a payment that needs follow-up. With User Data Functions in Microsoft Fabric, application logic can evaluate these conditions and publish a Business Event so downstream consumers can respond independently.\r\nYou can now create a User Data Function publisher directly from a Business Event in Real-Time hub. From the Publish menu, select the function publisher option, then Create new to start from the event contract. Fabric creates the function and connects it to the Event Schema Set, reducing the setup required to begin publishing schema-aware business events. You can also continue to use an existing function.\r\nFigure: Real…",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Create-a-User-Data-Function-to-publish-Business-Events-from-Real/ba-p/5410769",
+          "publishedOn": "2026-12-14T19:00:00.000Z",
+          "wordCount": null,
+          "title": "Create a User Data Function to publish Business Events from Real-Time hub (Generally Available)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/OneLake-and-the-Open-Lakehouse-Celebrating-progress-and-what-s/ba-p/5465560",
+          "author": "royon",
+          "description": "Making open data truly open across formats, engines, catalogs, and AI.\r\nThe future of data and AI is open, and the momentum behind open data technologies has never been stronger.\r\nOver the past few years, Apache Iceberg has emerged as a foundational technology for modern data platforms. What started as an open table format has grown into a thriving ecosystem spanning cloud providers, analytics engines, data catalogs, and AI platforms.\r\nAt Microsoft, we believe customers should have the freedom to use the best tools for their workloads without moving data, maintaining multiple copies, or being locked into a single platform.\r\nThat's the vision driving our investments in Microsoft OneLake.\r\nOver the past year, we've made significant progress expanding Apache Iceberg interoperability in OneLak…",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/OneLake-and-the-Open-Lakehouse-Celebrating-progress-and-what-s/ba-p/5465560",
+          "publishedOn": "2026-12-14T15:00:00.000Z",
+          "wordCount": null,
+          "title": "OneLake and the Open Lakehouse: Celebrating progress and what's next for Apache Iceberg, Polaris, and Ossie (Incubating)",
+          "imageUrl": null
+        },
+        {
           "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Share-ontologies-across-organizations-with-IQ-Sharing-Preview/ba-p/5464304",
           "author": "shiv_narayanan",
           "description": "Organizations everywhere are deploying agents to boost productivity. To turn data into reliable insights, those agents need context: what each entity represents and how entities relate to each other. The people who produce the data understand that meaning best, so they need a way to define it and share it along with the data. Today, IQ Sharing in Microsoft Fabric makes that possible. Producers can now share ontologies with recipients in other organizations, so the business context that makes data useful goes wherever the data goes.\r\nIQ Sharing is the Fabric capability for sharing data and context across tenants. A data producer creates a Share to choose what to share and who can receive it. They then share an invitation link to access the share. When a recipient accepts the invitation, Fab…",
@@ -2664,6 +2714,16 @@
       "siteUrl": "https://techcommunity.microsoft.com",
       "articles": [
         {
+          "id": "https://techcommunity.microsoft.com/blog/AppsonAzureBlog/from-on-premises-to-aks-a-gitops-playbook-for-modernizing-apps-on-azure/4582360",
+          "author": "shwetayadav",
+          "description": "Why this post:\nMoving an application from an on-premises Kubernetes cluster or a set of virtual machines to Azure Kubernetes Service (AKS) is rarely a lift-and-shift. In most enterprises the target is a shared, governed container platform that already has opinions about identity, networking, certificates, ingress, secrets and how changes reach production.\nThis post shares a repeatable flow I have used across several enterprise application modernization engagements. It is written for the platform engineers, DevOps engineers and app teams in the Apps on Azure community who are planning a similar move. It covers:\n\nthe prerequisites to agree with application teams before any work starts\nthe infrastructure foundation: Azure Container Registry, Azure Key Vault, storage for persistent volumes, an…",
+          "link": "https://techcommunity.microsoft.com/blog/AppsonAzureBlog/from-on-premises-to-aks-a-gitops-playbook-for-modernizing-apps-on-azure/4582360",
+          "publishedOn": "2026-12-15T14:03:45.000Z",
+          "wordCount": 30912,
+          "title": "From On-Premises to AKS: A GitOps Playbook for Modernizing Apps on Azure",
+          "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgyMzYwLVlMOFhzZA?revision=2"
+        },
+        {
           "id": "https://techcommunity.microsoft.com/blog/AppsonAzureBlog/announcing-azure-durable-task-integration-for-the-vercel-ai-sdk/4579107",
           "author": "tamirdresher",
           "description": "Your AI SDK agents can now survive worker crashes and redeployments, retry flaky tools independently, and wait for human approval without holding worker threads open. The new ai-sdk-azure-durable-task integration connects your TypeScript and JavaScript agents to Azure Durable Task Scheduler.\nThe npm package is in public preview, and the official AI SDK documentation and Next.js Cookbook guide are now live on ai-sdk.dev. The Microsoft Learn guide walks through an offline agent on the local emulator, then an authenticated Azure connection. APIs and behavior may change before general availability.\nYou keep the agent. The scheduler keeps track of the work.\nProduction reliability for the agent you already have\nKeep the progress you have paid for. Completed model steps and durable tool results a…",
@@ -4211,16 +4271,6 @@
           "wordCount": null,
           "title": "Building and Deploying Microsoft Hosted Agents to Microsoft Teams",
           "imageUrl": null
-        },
-        {
-          "id": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/round-table-building-browser-capable-agents-with-the-browser-automation-tool/4538581",
-          "author": "Lee_Stott",
-          "description": "Some of the most valuable work still lives inside a browser: booking a class, pulling a figure off a dashboard, filling in a portal form, gathering research across a dozen tabs. These are exactly the tasks people wish an agent could just do. On 22 July 2026 at 2:30 PM BST (7:00 PM IST), the Microsoft Foundry community is running a 40‑minute Discord round table on the Browser Automation tool : how how it helps agents complete real browser workflows, where you see risk or friction, and what samples, docs, and product improvements would help you adopt it.\nThis is a discussion, not a slideshow. Bring your real projects : the the web workflows you'd love to hand off, and the guardrails you'd want first. Join us in the Microsoft Foundry Discord community. Please arrive at the scheduled time for …",
-          "link": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/round-table-building-browser-capable-agents-with-the-browser-automation-tool/4538581",
-          "publishedOn": "2026-07-18T22:12:25.000Z",
-          "wordCount": 10080,
-          "title": "Round Table: Building Browser-Capable Agents with the Browser Automation Tool",
-          "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTM4NTgxLWRnNHdnTQ?revision=2"
         }
       ]
     },
@@ -4289,6 +4339,16 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/plugins/custom/microsoft/o365/custom-blog-rss?board=AzureDevCommunityBlog&size=100&label=Developer",
       "siteUrl": "https://techcommunity.microsoft.com",
       "articles": [
+        {
+          "id": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/getting-started-with-azure-notification-hubs-anh-a-push-notification-service/4580252",
+          "author": "sakti_patra",
+          "description": "Adding push notifications should not require building a separate delivery system for every device platform. Azure Notification Hubs provides a shared service for reaching apps through major platform notification services. This introduction explains the problem it solves and the main steps for setting up, registering, and testing an Android push notification, with links to official implementation guidance.\nWhat problem does Azure Notification Hubs solve?\nAn application that supports Android, iOS, and Windows must work with different platform notification services, credentials, device handles, and message formats. As its audience grows, the backend must also associate app installations with users or interest groups and keep their push handles current.\nAzure Notification Hubs provides a manag…",
+          "link": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/getting-started-with-azure-notification-hubs-anh-a-push-notification-service/4580252",
+          "publishedOn": "2026-12-15T05:30:00.000Z",
+          "wordCount": 28151,
+          "title": "Getting started with Azure Notification Hubs (ANH), a push notification service",
+          "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgwMjUyLWxZcDZBZQ?revision=3"
+        },
         {
           "id": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/beyond-rag-building-a-governed-multi-agent-support-assistant-on-azure/4575898",
           "author": "risthakur1213",
@@ -4458,16 +4518,6 @@
           "wordCount": null,
           "title": "MCP Connect: Why Every AI Engineer and Developer Should Care About the Model Context Protocol",
           "imageUrl": null
-        },
-        {
-          "id": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/round-table-building-browser-capable-agents-with-the-browser-automation-tool/4538581",
-          "author": "Lee_Stott",
-          "description": "Some of the most valuable work still lives inside a browser: booking a class, pulling a figure off a dashboard, filling in a portal form, gathering research across a dozen tabs. These are exactly the tasks people wish an agent could just do. On 22 July 2026 at 2:30 PM BST (7:00 PM IST), the Microsoft Foundry community is running a 40‑minute Discord round table on the Browser Automation tool : how how it helps agents complete real browser workflows, where you see risk or friction, and what samples, docs, and product improvements would help you adopt it.\nThis is a discussion, not a slideshow. Bring your real projects : the the web workflows you'd love to hand off, and the guardrails you'd want first. Join us in the Microsoft Foundry Discord community. Please arrive at the scheduled time for …",
-          "link": "https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/round-table-building-browser-capable-agents-with-the-browser-automation-tool/4538581",
-          "publishedOn": "2026-07-18T22:12:25.000Z",
-          "wordCount": 10080,
-          "title": "Round Table: Building Browser-Capable Agents with the Browser Automation Tool",
-          "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTM4NTgxLWRnNHdnTQ?revision=2"
         }
       ]
     },
@@ -5000,6 +5050,26 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/plugins/custom/microsoft/o365/custom-blog-rss?board=MicrosoftMechanicsBlog&size=50",
       "siteUrl": "https://techcommunity.microsoft.com",
       "articles": [
+        {
+          "id": "https://techcommunity.microsoft.com/blog/MicrosoftMechanicsBlog/microsoft-execution-containers--security-and-controls/4582422",
+          "author": "Zachary-Cavanell",
+          "description": "Put agents like GitHub Copilot, OpenClaw, and OpenAI Codex to work in Microsoft Execution Containers, limit each one to the files, networks, and system resources you approve, and push containment policies centrally from Microsoft Intune. \nGive every agent its own Microsoft Entra Agent ID to separate its actions from the signed-in user, and track its activity in Microsoft Defender with Agent 365. Block prompt injection attacks with Defender and keep sensitive data out of agents’ hands with Microsoft Purview. \nJeremy Chapman, Microsoft 365 Director, shares how to scale local agents across your organization with security enforced at the OS level. \nYour agent. Your rules. \n\nMicrosoft Execution Containers provide sandbox environments to local agents on Windows, and block anything outside the pa…",
+          "link": "https://techcommunity.microsoft.com/blog/MicrosoftMechanicsBlog/microsoft-execution-containers--security-and-controls/4582422",
+          "publishedOn": "2026-12-15T17:06:41.000Z",
+          "wordCount": 28080,
+          "title": "Microsoft Execution Containers | Security and Controls",
+          "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgyNDIyLTdlOWdNNA?revision=1"
+        },
+        {
+          "id": "https://techcommunity.microsoft.com/blog/MicrosoftMechanicsBlog/find-and-secure-local-agents-with-microsoft-agent-365/4580451",
+          "author": "Zachary-Cavanell",
+          "description": "See every local agent on your managed devices with Agent 365, isolate its execution in Microsoft Execution Containers on Windows 11, and define read, write and deny paths for each agent with Intune Agent Containment policies. \nGive each agent its own identity and scope its access with Conditional Access in Microsoft Entra. Its permissions tighten as its risk score climbs, based on runtime behavior, exposure and blast radius. Investigate agent incidents alongside the rest of your threats in Microsoft Defender, and contain them from the same Cases view. \nJeremy Chapman, Microsoft 365 Director, shares how to enable local agents across your organization and stay in control. \nExpose every local AI agent on your managed devices. \n\nMicrosoft Defender discovers them and Agent 365 displays instance…",
+          "link": "https://techcommunity.microsoft.com/blog/MicrosoftMechanicsBlog/find-and-secure-local-agents-with-microsoft-agent-365/4580451",
+          "publishedOn": "2026-12-15T17:04:46.000Z",
+          "wordCount": 30132,
+          "title": "Find and Secure Local Agents with Microsoft Agent 365",
+          "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgwNDUxLThla0FkNA?revision=1"
+        },
         {
           "id": "https://techcommunity.microsoft.com/blog/MicrosoftMechanicsBlog/new-high-assurance-account-lifecycle-in-microsoft-entra/4578460",
           "author": "Zachary-Cavanell",
