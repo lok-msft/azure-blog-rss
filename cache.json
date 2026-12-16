@@ -6,6 +6,26 @@
       "siteUrl": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/bg-p/fbc_fabricupdatesblogs",
       "articles": [
         {
+          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636",
+          "author": "ravra",
+          "description": "Most organizations don't have one data estate. They have several. Tables live in AWS Glue, Google Cloud Storage and Azure Data Lake Storage, and each estate is governed by a different catalog - Dremio Catalog, AWS Glue Data Catalog, Google Lakehouse Runtime Catalog, or one of the many catalogs built on Apache Iceberg. Operational platforms such as Azure Monitor and CONNECT by AVEVA hold their own high-value telemetry and industrial data, too. Every team made a reasonable choice. The result, though, is that the data needed for analytics and AI is spread across clouds and platforms.\r\nThe usual fixes have well-known costs. ETL pipelines copy data and require a great deal of maintenance to keep in sync with the source. Source-specific connectors each need their own maintenance, authentication …",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636",
+          "publishedOn": "2026-12-15T20:00:00.000Z",
+          "wordCount": null,
+          "title": "Bring your catalog, not your data: How we designed Catalog Federation in Microsoft OneLake (Generally Available)",
+          "imageUrl": null
+        },
+        {
+          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/2026-in-review-The-Microsoft-Fabric-and-Power-BI-stories-that/ba-p/5468308",
+          "author": "murray-kp",
+          "description": "In 2026, the Microsoft Fabric and Power BI blogs documented a remarkable year of product innovation. From agentic analytics and real-time intelligence to more governed data, modernized integration, and new ways to build applications and reports, our product teams delivered outstanding work.\r\nTo recognize and celebrate that, I asked them to choose the posts that they felt best represented their work in 2026, whether because a post marked an important launch, addressed a major customer need, captured meaningful progress, or simply reflected something the team was especially proud to deliver.\r\nRead on for some of their highlights!\r\nMicrosoft Fabric: Building an intelligent, connected data foundation\r\nData Engineering\r\nA defining Data Engineering moment was Introducing the data engineering age…",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/2026-in-review-The-Microsoft-Fabric-and-Power-BI-stories-that/ba-p/5468308",
+          "publishedOn": "2026-12-15T19:52:49.000Z",
+          "wordCount": null,
+          "title": "2026 in review: The Microsoft Fabric and Power BI stories that defined the year",
+          "imageUrl": null
+        },
+        {
           "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-semantic-model-four-ways-to-ask-Bringing-governed-Power-BI/ba-p/5425752",
           "author": "farhansoomro",
           "description": "The Power BI semantic model has long been the heart of modern analytics. As natural-language querying becomes a practical way for people to explore data, that model has another role: providing business context to AI.\r\nFigure: A governed Power BI semantic model supports four conversational experiences for different audiences and workflows.\r\nA question such as, “How did revenue change last quarter?” sounds simple. Answering it correctly requires more than locating a revenue column. The system must understand which measure defines revenue, which calendar defines “last quarter,” how the data relates to products and regions, and what the person asking is allowed to see.\r\nThat is why the semantic model matters. It brings measures, relationships, descriptions, and security rules together in a reu…",
@@ -2713,6 +2733,16 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/plugins/custom/microsoft/o365/custom-blog-rss?board=AppsonAzureBlog&size=100",
       "siteUrl": "https://techcommunity.microsoft.com",
       "articles": [
+        {
+          "id": "https://techcommunity.microsoft.com/blog/AppsonAzureBlog/inside-acr-artifact-cache-minimizing-upstream-work/4582548",
+          "author": "akashsinghal",
+          "description": "By: Akash Singhal, Kiran Challa, Luis Dieguez, Nathan Anderson\nIntroduction\nWhen a customer pulls an image directly from an upstream registry, the upstream performs the work needed to satisfy that pull. Pulling the same un-cached image through ACR Artifact Cache should not multiply that work just because ACR is also serving concurrent clients and hydrating content for later use.\nOur goal is simple: one pull of myregistry.azurecr.io/dockerhub/library/node:latest should cost the upstream one unit of work, the same as one pull of docker.io/library/node:latest. When many nodes pull that image at once, going through ACR should cost the upstream less than each node pulling directly, because ACR can satisfy the whole burst with one upstream operation per artifact.\nIn the first article in this ser…",
+          "link": "https://techcommunity.microsoft.com/blog/AppsonAzureBlog/inside-acr-artifact-cache-minimizing-upstream-work/4582548",
+          "publishedOn": "2026-12-16T00:46:36.000Z",
+          "wordCount": 27111,
+          "title": "Inside ACR Artifact Cache: Minimizing Upstream Work",
+          "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTgyNTQ4LXVrcGtyMQ?revision=3"
+        },
         {
           "id": "https://techcommunity.microsoft.com/blog/AppsonAzureBlog/from-on-premises-to-aks-a-gitops-playbook-for-modernizing-apps-on-azure/4582360",
           "author": "shwetayadav",
@@ -5957,6 +5987,26 @@
       "feedUrl": "https://devblogs.microsoft.com/microsoft365dev/feed/",
       "siteUrl": "https://devblogs.microsoft.com/microsoft365dev/",
       "articles": [
+        {
+          "id": "https://devblogs.microsoft.com/microsoft365dev/?p=26615",
+          "author": "Steve Pucelik",
+          "description": "With this three-part Secure by design series, we do a deep dive into how SharePoint Embedded is designed so that the content an application stores for you lives inside the Microsoft 365 consuming tenant, under your policies, your identities, and your audit log. We take you through the full path: container types, registration and consent, […]\nThe post Secure by design: Stay in control of ISV app access – Part 2 appeared first on Microsoft 365 Developer Blog.",
+          "link": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/",
+          "publishedOn": "2026-12-15T14:00:30.000Z",
+          "wordCount": 8593,
+          "title": "Secure by design: Stay in control of ISV app access – Part 2",
+          "imageUrl": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2026/12/SPE-Blog-Social-Image-20261204.webp"
+        },
+        {
+          "id": "https://devblogs.microsoft.com/microsoft365dev/?p=26652",
+          "author": "Paolo Pialorsi, Patrick Chanezon",
+          "description": "What if your coding assistant understood not only your repository, but also the business behind it? Today, with Microsoft IQ, and Work IQ in particular, GitHub Copilot can securely bring requirements, conversations, and decisions stored in Microsoft 365 directly into an AI-assisted development session, while respecting your existing permissions. You no longer need to copy […]\nThe post GitHub Copilot meets Microsoft IQ! appeared first on Microsoft 365 Developer Blog.",
+          "link": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/",
+          "publishedOn": "2026-12-14T10:36:31.000Z",
+          "wordCount": 8145,
+          "title": "GitHub Copilot meets Microsoft IQ!",
+          "imageUrl": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2026/11/Work-IQ-Video-Cover.webp"
+        },
         {
           "id": "https://devblogs.microsoft.com/microsoft365dev/?p=26187",
           "author": "Office Extensibility team",

@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://lok-msft.github.io/azure-blog-rss/index.html</id>
     <title>Azure::Blog::Update</title>
-    <updated>2026-12-15T18:40:54.157Z</updated>
+    <updated>2026-12-16T11:13:13.785Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://lok-msft.github.io/azure-blog-rss/index.html"/>
     <link rel="self" href="https://lok-msft.github.io/azure-blog-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Inside ACR Artifact Cache: Minimizing Upstream Work]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/inside-acr-artifact-cache-minimizing-upstream-work/4582548</id>
+        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/inside-acr-artifact-cache-minimizing-upstream-work/4582548"/>
+        <updated>2026-12-16T00:46:36.000Z</updated>
+        <summary type="html"><![CDATA[By: Akash Singhal, Kiran Challa, Luis Dieguez, Nathan Anderson
+Introduction
+When a customer pulls an image directly from an upstream registry, the upstream performs the work needed to satisfy that pull. Pulling the same un-cached image through ACR Artifact Cache should not multiply that work just because ACR is also serving concurrent clients and hydrating content for later use.
+Our goal is simple: one pull of myregistry.azurecr.io/dockerhub/library/node:latest should cost the upstream one unit of work, the same as one pull of docker.io/library/node:latest. When many nodes pull that image at once, going through ACR should cost the upstream less than each node pulling directly, because ACR can satisfy the whole burst with one upstream operation per artifact.
+In the first article in this ser…]]></summary>
+        <author>
+            <name>akashsinghal</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bring your catalog, not your data: How we designed Catalog Federation in Microsoft OneLake (Generally Available)]]></title>
+        <id>https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636</id>
+        <link href="https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636"/>
+        <updated>2026-12-15T20:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Most organizations don't have one data estate. They have several. Tables live in AWS Glue, Google Cloud Storage and Azure Data Lake Storage, and each estate is governed by a different catalog - Dremio Catalog, AWS Glue Data Catalog, Google Lakehouse Runtime Catalog, or one of the many catalogs built on Apache Iceberg. Operational platforms such as Azure Monitor and CONNECT by AVEVA hold their own high-value telemetry and industrial data, too. Every team made a reasonable choice. The result, though, is that the data needed for analytics and AI is spread across clouds and platforms.
+The usual fixes have well-known costs. ETL pipelines copy data and require a great deal of maintenance to keep in sync with the source. Source-specific connectors each need their own maintenance, authentication …]]></summary>
+        <author>
+            <name>ravra</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 in review: The Microsoft Fabric and Power BI stories that defined the year]]></title>
+        <id>https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/2026-in-review-The-Microsoft-Fabric-and-Power-BI-stories-that/ba-p/5468308</id>
+        <link href="https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/2026-in-review-The-Microsoft-Fabric-and-Power-BI-stories-that/ba-p/5468308"/>
+        <updated>2026-12-15T19:52:49.000Z</updated>
+        <summary type="html"><![CDATA[In 2026, the Microsoft Fabric and Power BI blogs documented a remarkable year of product innovation. From agentic analytics and real-time intelligence to more governed data, modernized integration, and new ways to build applications and reports, our product teams delivered outstanding work.
+To recognize and celebrate that, I asked them to choose the posts that they felt best represented their work in 2026, whether because a post marked an important launch, addressed a major customer need, captured meaningful progress, or simply reflected something the team was especially proud to deliver.
+Read on for some of their highlights!
+Microsoft Fabric: Building an intelligent, connected data foundation
+Data Engineering
+A defining Data Engineering moment was Introducing the data engineering age…]]></summary>
+        <author>
+            <name>murray-kp</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[One semantic model, four ways to ask: Bringing governed Power BI data to AI]]></title>
         <id>https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/One-semantic-model-four-ways-to-ask-Bringing-governed-Power-BI/ba-p/5425752</id>
@@ -79,6 +119,17 @@ the infrastructure foundation: Azure Container Registry, Azure Key Vault, storag
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Secure by design: Stay in control of ISV app access – Part 2]]></title>
+        <id>https://devblogs.microsoft.com/microsoft365dev/?p=26615</id>
+        <link href="https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2/"/>
+        <updated>2026-12-15T14:00:30.000Z</updated>
+        <summary type="html"><![CDATA[With this three-part Secure by design series, we do a deep dive into how SharePoint Embedded is designed so that the content an application stores for you lives inside the Microsoft 365 consuming tenant, under your policies, your identities, and your audit log. We take you through the full path: container types, registration and consent, […]
+The post Secure by design: Stay in control of ISV app access – Part 2 appeared first on Microsoft 365 Developer Blog.]]></summary>
+        <author>
+            <name>Steve Pucelik</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Getting started with Azure Notification Hubs (ANH), a push notification service]]></title>
         <id>https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/getting-started-with-azure-notification-hubs-anh-a-push-notification-service/4580252</id>
         <link href="https://techcommunity.microsoft.com/blog/AzureDevCommunityBlog/getting-started-with-azure-notification-hubs-anh-a-push-notification-service/4580252"/>
@@ -129,6 +180,17 @@ That's the vision driving our investments in Microsoft OneLake.
 Over the past year, we've made significant progress expanding Apache Iceberg interoperability in OneLak…]]></summary>
         <author>
             <name>royon</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHub Copilot meets Microsoft IQ!]]></title>
+        <id>https://devblogs.microsoft.com/microsoft365dev/?p=26652</id>
+        <link href="https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/"/>
+        <updated>2026-12-14T10:36:31.000Z</updated>
+        <summary type="html"><![CDATA[What if your coding assistant understood not only your repository, but also the business behind it? Today, with Microsoft IQ, and Work IQ in particular, GitHub Copilot can securely bring requirements, conversations, and decisions stored in Microsoft 365 directly into an AI-assisted development session, while respecting your existing permissions. You no longer need to copy […]
+The post GitHub Copilot meets Microsoft IQ! appeared first on Microsoft 365 Developer Blog.]]></summary>
+        <author>
+            <name>Paolo Pialorsi, Patrick Chanezon</name>
         </author>
     </entry>
     <entry>
