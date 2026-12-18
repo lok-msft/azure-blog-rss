@@ -2,10 +2,100 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://lok-msft.github.io/azure-blog-rss/index.html</id>
     <title>Azure::Blog::Update</title>
-    <updated>2026-12-17T04:55:02.471Z</updated>
+    <updated>2026-12-18T04:16:25.768Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://lok-msft.github.io/azure-blog-rss/index.html"/>
     <link rel="self" href="https://lok-msft.github.io/azure-blog-rss/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[From data silos to OneLake: Wallenius Wilhelmsen's journey from Databricks and Synapse to Microsoft Fabric]]></title>
+        <id>https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-data-silos-to-OneLake-Wallenius-Wilhelmsen-s-journey-from/ba-p/5468365</id>
+        <link href="https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-data-silos-to-OneLake-Wallenius-Wilhelmsen-s-journey-from/ba-p/5468365"/>
+        <updated>2026-12-17T19:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Co-authors 
+
+Wallenius Wilhelmsen: Jon Terje Tjønn (Lead Data Architect), Shuang Wu (Data Engineering Lead), Prateek Vadodaria (Data Governance Lead)
+Microsoft: Anu Venkataraman (Senior Program Manager), Christian Farestveit (Senior Cloud Solution Architect)
+
+When the challenge isn't data volume, but data complexity
+Wallenius Wilhelmsen moves vehicles across approximately 128 vessels and 15 trade lanes, generating data across every stage of that journey. From shipping operations and finance to customer services and analytics, teams depend on reliable, timely data to make decisions. The challenge was not simply managing growing data volumes, but making information accessible, trustworthy, and reusable across the business without increasing engineering complexity.
+Over time, its analy…]]></summary>
+        <author>
+            <name>anuyogam</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Beyond row counts: Benchmarking Project Osmos (Preview)]]></title>
+        <id>https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Beyond-row-counts-Benchmarking-Project-Osmos-Preview/ba-p/5465905</id>
+        <link href="https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Beyond-row-counts-Benchmarking-Project-Osmos-Preview/ba-p/5465905"/>
+        <updated>2026-12-17T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A pipeline can process every row and still make the wrong decision. It can merge two different customers, fill a review queue with rows nobody can act on, or fail a requirement it was never given. Row counts catch none of these.
+To see how Project Osmos, the Fabric data engineering agent now in preview, handles decisions like these, we ran three synthetic data engineering trials. In each one, Project Osmos received written instructions and a frozen set of test data and policy files, then planned, built, and ran the notebooks itself. A separate grader compared the saved tables with reference answers the agent never saw, and an engineer reviewed the evidence and made the accept-or-reject call on each delivery.
+The first thing we checked was whether 400 planted lookalike customer pairs—reco…]]></summary>
+        <author>
+            <name>achrafc_msft</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Plan your Fabric governance architecture with policies (Preview)]]></title>
+        <id>https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448</id>
+        <link href="https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448"/>
+        <updated>2026-12-17T17:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and workloads should be available, who can use them, and where. Fabric policies help put those governance decisions into practice.
+Use the policies preview to plan which capabilities to enable across your tenant and capacities. This example shows how to turn those decisions into item creation rules, validate them on a test capacity, and automate deployment across capacities.
+Design your governance architecture
+Planning governance ahead of rollout helps teams adopt new capabilities with clear expectations about what they can use and where. It gives administrators time to:
+
+Assess new capabilities before broad adoption. Review risk…]]></summary>
+        <author>
+            <name>t-dmarcovich1</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From Application Traces to Actionable Evidence]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/from-application-traces-to-actionable-evidence/4583322</id>
+        <link href="https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/from-application-traces-to-actionable-evidence/4583322"/>
+        <updated>2026-12-17T13:45:56.000Z</updated>
+        <summary type="html"><![CDATA[AI agents are becoming part of how teams investigate production issues. But connecting an agent to telemetry is only the first step. A distributed application can generate thousands of spans across services, dependencies, models, and tools. Giving an agent access to all those spans does not automatically tell it which transactions are affected, what changed, or where to investigate next. 
+With Azure Monitor traces (Preview), developers and SREs can analyze complete distributed traces at scale. Through MCP tools, AI agents can use trace-level analysis to investigate issues without reconstructing every execution path from individual spans. 
+Why raw span access is not enough
+Consider a familiar production question: Why are checkouts getting slower? 
+A single checkout may involve an API gatewa…]]></summary>
+        <author>
+            <name>KayodePrince</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Agentic ITOps in Practice: Morning CVE Checks with Azure SRE Agent]]></title>
+        <id>https://techcommunity.microsoft.com/blog/AppsonAzureBlog/agentic-itops-in-practice-morning-cve-checks-with-azure-sre-agent/4583217</id>
+        <link href="https://techcommunity.microsoft.com/blog/AppsonAzureBlog/agentic-itops-in-practice-morning-cve-checks-with-azure-sre-agent/4583217"/>
+        <updated>2026-12-17T09:39:08.000Z</updated>
+        <summary type="html"><![CDATA[Whenever a critical CVSS 10.0 vulnerability drops overnight (like CVE-2026-125690), my morning starts with the same questions. Did we install that package on any of our Azure VMs? What about VMs that are currently stopped? And if the vendor ships separate fixes per release branch (15.84.7 for 15.x, 14.7.48883 for 14.7), which hosts actually need work?
+Normally, automating a check like this means wiring together a script, a Logic App, a few KQL queries, and an HTML or PDF formatter. Before long, you have one more internal pipeline to maintain, and every run repeats the same fixed steps.
+Instead of building another pipeline, I handed our weekly Monday CVE sweep (and on-demand morning spot checks) to Azure SRE Agent. Most people think of SRE Agent for late-night outage alerts, so I wanted to …]]></summary>
+        <author>
+            <name>yama_pan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Critical PHP Security Release (17 December 2026): Updates for Azure App Service on Linux]]></title>
+        <id>https://azure.github.io/AppService/2026/12/17/php-security-release-app-service-linux.html</id>
+        <link href="https://azure.github.io/AppService/2026/12/17/php-security-release-app-service-linux.html"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Update (17 December 2026): The rollout of updated built-in PHP images for Azure App Service on Linux has started on the Latest Platform Release Channel.]]></summary>
+        <author>
+            <name>Azure App Service</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Critical PHP Security Release (17 December 2026): Updates for WordPress on Azure App Service]]></title>
+        <id>https://azure.github.io/AppService/2026/12/17/php-security-release-wordpress-app-service.html</id>
+        <link href="https://azure.github.io/AppService/2026/12/17/php-security-release-wordpress-app-service.html"/>
+        <updated>2026-12-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Update (17 December 2026): We are rolling out updated WordPress on App Service images with the patched PHP versions. We will update this post as the rollout progresses.]]></summary>
+        <author>
+            <name>Azure App Service</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Why semantic model AI readiness comes first in conversational analytics]]></title>
         <id>https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340</id>
@@ -69,6 +159,16 @@ Our goal is simple: one pull of myregistry.azurecr.io/dockerhub/library/node:lat
 In the first article in this ser…]]></summary>
         <author>
             <name>akashsinghal</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Roll back a bad deployment in one click on Azure App Service for Linux]]></title>
+        <id>https://azure.github.io/AppService/2026/12/16/code-deployment-rollback.html</id>
+        <link href="https://azure.github.io/AppService/2026/12/16/code-deployment-rollback.html"/>
+        <updated>2026-12-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[You push a change, the deployment succeeds, and a few minutes later your app is broken. Maybe a dependency moved, maybe a config file went missing from the package, maybe it’s just a bug. Whatever the cause, the first thing you want is your working app back. Debugging can wait.]]></summary>
+        <author>
+            <name>Azure App Service</name>
         </author>
     </entry>
     <entry>
@@ -8083,27 +8183,6 @@ Building an agent is one thing. Running a fleet of them at scale, in front of re
 Non-det…]]></summary>
         <author>
             <name>Ron Frenkel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Microsoft Agent Framework Multi-Agent Workflow Architecture for Automated Kubernetes Assessments]]></title>
-        <id>https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/microsoft-agent-framework-multi-agent-workflow-architecture-for-automated-kubern/4538371</id>
-        <link href="https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/microsoft-agent-framework-multi-agent-workflow-architecture-for-automated-kubern/4538371"/>
-        <updated>2026-07-21T07:46:08.000Z</updated>
-        <summary type="html"><![CDATA[Why this system generates tests (design rationale)
-This project does not generate tests just to "check code." It generates tests because, in a Kubernetes learning game, the test suite is the grading contract.
-The design goals are:
-
-Scale content creation: instructors should not hand-author every task and checker.
-Keep grading objective: student success is measured against Kubernetes API state, not subjective review.
-Avoid fragile tasks: generated tasks must survive empty/wrong cluster states without crashing.
-Make failures repairable: when checks break, the system should patch and re-validate automatically.
-
-So the pipeline generates a full task package (setup, answer, check, cleanup) where tests define exactly what "correct" means.
-Lifecycle: from concept to production-ready grader
-Reader…]]></summary>
-        <author>
-            <name>cyruswong</name>
         </author>
     </entry>
     <entry>
