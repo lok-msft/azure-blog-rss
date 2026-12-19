@@ -6,6 +6,16 @@
       "siteUrl": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/bg-p/fbc_fabricupdatesblogs",
       "articles": [
         {
+          "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677",
+          "author": "goupadhy",
+          "description": "The December 2026 release of the on-premises data gateway (version 3000.346) continues our commitment to secure, reliable, and accessible connectivity between on-premises data sources and Microsoft Fabric services.\r\nThis release focuses on strengthening gateway security, improving performance and reliability, enhancing diagnostics, and updating underlying dependencies to maintain compatibility with the latest Power Query capabilities.\r\nGeneral improvements and fixes\r\nThis release includes fixes to improve gateway stability, error handling, and communication reliability, helping reduce retry scenarios and improve overall operational resilience.\r\nFeature updates and new capabilities in OPDG\r\nThis release introduces enhancements to gateway connectivity, data source management, and authentication capabilities, including improvements to key integration scenarios and connector support.\r\nPower BI Desktop compatibility\r\nThis update brings the on-premises data gateway up to date with the December 2026 release of Power BI Desktop.\r\n\r\nDownload on-premises data gateway (standard mode)\r\nDownload on-premises data gateway (personal mode)\r\n\r\nWith this version of the gateway, reports you publish to the Power BI Service and refresh through the gateway use the same query execution logic and runtime as the December version of Power BI Desktop.\r\nNext steps\r\nUpgrade to version 3000.346 to get the latest accessibility, configuration reliability, and diagnostics improvements.\r\nPlease share feedback and feature requests through the Power BI Ideas forum to help shape future gateway investments.\r\nThank you!",
+          "link": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-premises-data-gateway-December-2026-release/ba-p/5468677",
+          "publishedOn": "2026-12-18T15:00:00.000Z",
+          "wordCount": null,
+          "title": "On-premises data gateway December 2026 release",
+          "imageUrl": null
+        },
+        {
           "id": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-data-silos-to-OneLake-Wallenius-Wilhelmsen-s-journey-from/ba-p/5468365",
           "author": "anuyogam",
           "description": "Co-authors \r\n\r\nWallenius Wilhelmsen: Jon Terje Tjønn (Lead Data Architect), Shuang Wu (Data Engineering Lead), Prateek Vadodaria (Data Governance Lead)\r\nMicrosoft: Anu Venkataraman (Senior Program Manager), Christian Farestveit (Senior Cloud Solution Architect)\r\n\r\nWhen the challenge isn't data volume, but data complexity\r\nWallenius Wilhelmsen moves vehicles across approximately 128 vessels and 15 trade lanes, generating data across every stage of that journey. From shipping operations and finance to customer services and analytics, teams depend on reliable, timely data to make decisions. The challenge was not simply managing growing data volumes, but making information accessible, trustworthy, and reusable across the business without increasing engineering complexity.\r\nOver time, its analy…",
@@ -1743,6 +1753,36 @@
       "siteUrl": "https://azure.github.io/AppService/",
       "articles": [
         {
+          "id": "https://azure.github.io/AppService/2026/12/18/latest-iis-security-updates-for-azure-app-service-windows.html",
+          "author": null,
+          "description": "Update (18 December 2026): Azure App Service for Windows is fully patched for CVE-2026-145705. Restart your apps so they run with the updated components.",
+          "link": "https://azure.github.io/AppService/2026/12/18/latest-iis-security-updates-for-azure-app-service-windows.html",
+          "publishedOn": "2026-12-18T00:00:00.000Z",
+          "wordCount": 957,
+          "title": "CVE-2026-145705: Windows HTTP.sys security update for Azure App Service",
+          "imageUrl": "https://azure.github.io/AppService/assets/images/icon.png"
+        },
+        {
+          "id": "https://azure.github.io/AppService/2026/12/18/node-security-release-app-service-linux.html",
+          "author": null,
+          "description": "Update (December 18, 2026): The rollout of the updated built-in Node.js 26 image for Azure App Service on Linux has started on the Latest Platform Release Channel.",
+          "link": "https://azure.github.io/AppService/2026/12/18/node-security-release-app-service-linux.html",
+          "publishedOn": "2026-12-18T00:00:00.000Z",
+          "wordCount": 1048,
+          "title": "Critical Node.js 26 Security Update (December 18, 2026) for Azure App Service on Linux",
+          "imageUrl": "https://azure.github.io/AppService/assets/images/icon.png"
+        },
+        {
+          "id": "https://azure.github.io/AppService/2026/12/18/node-security-release-app-service-windows.html",
+          "author": null,
+          "description": "Update (December 18, 2026): An update of the built-in Node.js 26 runtime on Azure App Service for Windows is currently rolling out. We will update this post when it’s complete.",
+          "link": "https://azure.github.io/AppService/2026/12/18/node-security-release-app-service-windows.html",
+          "publishedOn": "2026-12-18T00:00:00.000Z",
+          "wordCount": 1023,
+          "title": "Critical Node.js 26 Security Update (December 18, 2026) for Azure App Service on Windows",
+          "imageUrl": "https://azure.github.io/AppService/assets/images/icon.png"
+        },
+        {
           "id": "https://azure.github.io/AppService/2026/12/17/php-security-release-app-service-linux.html",
           "author": null,
           "description": "Update (17 December 2026): The rollout of updated built-in PHP images for Azure App Service on Linux has started on the Latest Platform Release Channel.",
@@ -2795,16 +2835,6 @@
           "wordCount": null,
           "title": "🏆 Agents League: Celebrating the Builders Who Made Agents Battle for Glory",
           "imageUrl": null
-        },
-        {
-          "id": "https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/set-up-plaud-note-pro-with-microsoft-foundry/4537428",
-          "author": "suzarilshah",
-          "description": "Prerequisites\n\nRiffado, up and running: follow the setup guide in the official Riffado repository to get it going with Docker Compose.\nA Microsoft Foundry (formerly Azure AI Foundry) resource, with the models you want deployed; in my case, whisper for transcription and o3-mini for summaries.\nA Plaud device, or any audio recordings you can import into Riffado.\n\nOnce Riffado is up, head to the Settings page > Providers > Add Provider, and select Custom. This is where the Azure details will go.\nWhy \"OpenAI-compatible\" isn’t one thing on Microsoft Foundry\nAzure AI Foundry exposes two different API surfaces on the same resource, and which one serves your model depends on the model:\n\n\n\nSurface\n\nPath shape\n\nServes\n\nOpenAI-compatible?\n\n\nv1 route\n\n/openai/v1/…\n\ngpt-4o-transcribe, gpt-4o-mini-transc…",
-          "link": "https://techcommunity.microsoft.com/blog/EducatorDeveloperBlog/set-up-plaud-note-pro-with-microsoft-foundry/4537428",
-          "publishedOn": "2026-07-22T14:59:24.000Z",
-          "wordCount": null,
-          "title": "Set Up Plaud Note Pro with Microsoft Foundry",
-          "imageUrl": null
         }
       ]
     },
@@ -2813,6 +2843,26 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/plugins/custom/microsoft/o365/custom-blog-rss?board=AppsonAzureBlog&size=100",
       "siteUrl": "https://techcommunity.microsoft.com",
       "articles": [
+        {
+          "id": "https://techcommunity.microsoft.com/blog/AppsonAzureBlog/ask-your-azure-sre-agent-where-the-money-goes-the-new-finops-plugin/4583731",
+          "author": "puneetguptams",
+          "description": "Your Azure SRE Agent already watches the health of your apps. With the new azure-finops plugin, it can also watch what they cost. You install the plugin, type one sentence in chat, and the agent builds a cost dashboard for you and keeps it fresh every day.\nFinOps (short for \"financial operations\") is the practice of making engineering teams aware of, and responsible for, what their cloud resources cost. This plugin brings that practice into the agent you already use, so cost questions get the same treatment as reliability questions.\nThe plugin is now in the built-in Azure SRE Agent plugin marketplace.\n\nEarly preview (alpha). This is an early version of the plugin. Expect some rough edges, and expect things to change between versions. We want your feedback: what worked, what didn't, and wha…",
+          "link": "https://techcommunity.microsoft.com/blog/AppsonAzureBlog/ask-your-azure-sre-agent-where-the-money-goes-the-new-finops-plugin/4583731",
+          "publishedOn": "2026-12-19T00:03:16.000Z",
+          "wordCount": null,
+          "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
+          "imageUrl": null
+        },
+        {
+          "id": "https://techcommunity.microsoft.com/blog/AppsonAzureBlog/self-aware-apps-what-happens-when-your-team-can-see-the-whole-application/4583473",
+          "author": "Nir_Mashkowski",
+          "description": "Ask a simple question in a planning meeting: \"Which bugs made users leave our platform?\"\nWatch what happens. One person gets the job. They pull the churn numbers from the revenue system, then search the support tickets, then scroll through GitHub issues, then open the telemetry to see whether errors spiked before a customer went quiet. Every system speaks its own language, so they spend half the time working out what each one is actually telling them, and the other half making sure the numbers line up: whose definition of \"churned\" is this, and why doesn't the ticket count match the issue count? A few days later, you get an answer stitched together from four partial views, and by then the question is no longer relevant.\nNothing in that story is broken. Every system did its job. The problem…",
+          "link": "https://techcommunity.microsoft.com/blog/AppsonAzureBlog/self-aware-apps-what-happens-when-your-team-can-see-the-whole-application/4583473",
+          "publishedOn": "2026-12-18T04:21:31.000Z",
+          "wordCount": null,
+          "title": "Self-Aware Apps: What Happens When Your Team Can See the Whole Application",
+          "imageUrl": null
+        },
         {
           "id": "https://techcommunity.microsoft.com/blog/AppsonAzureBlog/agentic-itops-in-practice-morning-cve-checks-with-azure-sre-agent/4583217",
           "author": "yama_pan",
@@ -4304,16 +4354,6 @@
           "wordCount": 7610,
           "title": "Share Azure Monitor Logs to Microsoft Fabric (preview)",
           "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTQxMTk5LUZZVDFrcw?revision=9"
-        },
-        {
-          "id": "https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/take-command-of-your-microsoft-foundry-ai-agents-with-the-azure-copilot-observab/4538681",
-          "author": "Ron Frenkel",
-          "description": "Generative AI (GenAI) agents are moving from prototypes to production, running as part of real distributed applications. When a Microsoft Foundry agent slows down, returns errors, or spikes in token usage, teams need to know why - fast, and with evidence. The Azure Copilot Observability Agent, generally available and powered by Azure Monitor, makes Foundry and GenAI agent investigations a first-class scenario. You can investigate agent failures, latency, tool-call errors, and backend saturation through the same signals that run your Azure estate.\nWhy AI observability matters in production\nBuilding an agent is one thing. Running a fleet of them at scale, in front of real users, is another. AI applications also introduce behaviors that traditional monitoring wasn't built to explain:\n\nNon-det…",
-          "link": "https://techcommunity.microsoft.com/blog/AzureObservabilityBlog/take-command-of-your-microsoft-foundry-ai-agents-with-the-azure-copilot-observab/4538681",
-          "publishedOn": "2026-07-21T16:28:48.000Z",
-          "wordCount": 9529,
-          "title": "Take command of your Microsoft Foundry AI agents with the Azure Copilot Observability Agent",
-          "imageUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTM4NjgxLWlQOXFHNg?revision=10"
         }
       ]
     },
@@ -5579,16 +5619,6 @@
           "wordCount": 7961,
           "title": "Move Agent Orchestration/Workflows out of Code with Agent Framework Declarative Workflows 1.0",
           "imageUrl": "https://devblogs.microsoft.com/agent-framework/wp-content/uploads/sites/78/2026/05/Azure-AI-Foundry-Agent-Framework-Color.webp"
-        },
-        {
-          "id": "https://devblogs.microsoft.com/agent-framework/?p=5717",
-          "author": "Wes Steyn",
-          "description": "Your agents can now be built on a stable, batteries-included harness – the loop, planning, memory, context management, approvals, and telemetry that turn a model into an agent that actually does things – in both Python and .NET. What is an agent harness? An agent harness is the scaffolding that turns a language model into […]\nThe post The Microsoft Agent Framework Harness is now released appeared first on Microsoft Agent Framework.",
-          "link": "https://devblogs.microsoft.com/agent-framework/the-microsoft-agent-framework-harness-is-now-released/",
-          "publishedOn": "2026-07-22T08:54:03.000Z",
-          "wordCount": 7960,
-          "title": "The Microsoft Agent Framework Harness is now released",
-          "imageUrl": "https://devblogs.microsoft.com/agent-framework/wp-content/uploads/sites/78/2026/07/harness-agent-now-released.webp"
         }
       ]
     },
@@ -5996,16 +6026,6 @@
           "wordCount": 7230,
           "title": "Find any commit in seconds: Commit Search comes to Azure DevOps",
           "imageUrl": "https://devblogs.microsoft.com/devops/wp-content/uploads/sites/6/2026/07/commit_search_feature1.webp"
-        },
-        {
-          "id": "https://devblogs.microsoft.com/devops/?p=73132",
-          "author": "Gloridel Morales",
-          "description": "We are releasing new patches for our self‑hosted product, Azure DevOps Server. We strongly recommend that all customers stay up to date with the latest, most secure version of Azure DevOps Server. The most recent release, Azure DevOps Server, is available on the download page. The following versions have been patched. For more details on […]\nThe post July Patches for Azure DevOps Server appeared first on Azure DevOps Blog.",
-          "link": "https://devblogs.microsoft.com/devops/july-patches-for-azure-devops-server-3/",
-          "publishedOn": "2026-07-21T19:23:57.000Z",
-          "wordCount": 6834,
-          "title": "July Patches for Azure DevOps Server",
-          "imageUrl": "https://devblogs.microsoft.com/devops/wp-content/uploads/sites/6/2022/06/HERO.jpg"
         }
       ]
     },
